@@ -1,87 +1,77 @@
 {
- "date": "2026-12-06",
- "weekday": "Sunday",
- "title": "BACK TO BASICS · HEAVY LIFTS + THE ENGINE · 60:00",
- "vibe": "GREEN · 60 MIN · HEAVY, SIMPLE, HARD",
- "why": "Eight hours of sleep, nothing sore, two weeks of easy 2 mi runs behind you, so today is the plain version: lift heavy for the legs, lift heavy for the upper body, then a run and swing engine to burn it down. No gimmicks. Every load is written so you can beat it next week.",
+ "date": "2026-12-07",
+ "weekday": "Monday",
+ "title": "SINGLE LEG + BACK · THEN FAST QUARTERS · 60:00",
+ "vibe": "GREEN · 60 MIN · HARD, BASIC, NO HINGE",
+ "why": "Yesterday was deadlifts and swings, so today the legs work one at a time and the back pulls, with no heavy hinge. Then six fast quarter miles at 9.0, half a click past the 8.5 you held yesterday.",
  "estMin": 60,
  "blocks": [
   {
    "id": "warmup",
    "kind": "warmup",
-   "title": "WARM-UP · 7 MIN · HIPS, HAMSTRINGS, SHOULDERS",
-   "meta": "ONE PASS · Moves Method Day A",
+   "title": "WARM-UP · 8 MIN · ANKLES, KNEES, HIPS, SHOULDERS",
+   "meta": "ONE PASS · Moves Method Day B",
    "items": [
     { "name": "Treadmill jog 2:00 @ 6.0", "detail": "quick, short steps" },
-    { "name": "Hamstring walkouts x5", "detail": "walk the hands out to a plank and back" },
-    { "name": "Jefferson curl x5 with the 35", "detail": "slow, one vertebra at a time, light" },
-    { "name": "Thoracic rotations x8/side", "detail": "on all fours, hand behind the head" },
-    { "name": "Horse-stance squat x10", "detail": "wide, sit deep, knees out" },
-    { "name": "Shoulder dislocates with the towel x10", "detail": "" },
-    { "name": "Ramp sets: Tonal deadlift x5 light, x3 medium · double KB front squat 2x45 x3 · double KB press 2x45 x2", "detail": "find your working Tonal weight here" }
+    { "name": "Ankle rolls in a deep squat x10/side", "detail": "hold the door frame or the Tonal if needed" },
+    { "name": "Toe squats 0:30", "detail": "kneel back on curled toes" },
+    { "name": "Knee drives x10/side", "detail": "stand tall, drive the knee to the chest" },
+    { "name": "Single-leg balance 0:20/side", "detail": "eyes closed for the last 10 seconds" },
+    { "name": "Side step-ups on the Tonal bench x8/side", "detail": "bodyweight, slow down" },
+    { "name": "Shoulder extensions x10 + scapular push-ups x10", "detail": "" },
+    { "name": "Ramp sets: Bulgarian split squat bodyweight x5/side · Tonal lat pulldown x8 light", "detail": "find the pulldown weight here" }
    ],
-   "text": "Set up before the clock: Tonal bar on the low arms, 2x45 by the Tonal, 60 and treadmill ready for the engine."
+   "text": "Set up before the clock: Tonal bench behind you for the split squats, 2x45 beside it, 52 DB out, lat bar on the high arms."
   },
   {
-   "id": "lower",
+   "id": "legs-back",
    "kind": "main",
-   "title": "BLOCK A · LOWER STRENGTH · EVERY 2:30 × 5 ROUNDS · 12:30",
-   "meta": "5 ROUNDS · start a set every 2:30, rest whatever is left · heavy, clean reps, RPE 8",
-   "format": "every-2:30 heavy superset (Neupert #64 G&B logic, grind pair on a clock)",
-   "workRest": "every 2:30 x 5 · ~1:00 work, ~1:30 rest",
+   "title": "BLOCK A · SINGLE LEG + BACK · EMOM 20 MIN",
+   "meta": "4 ROUNDS of 5 stations · a new station every minute · 20 SETS · RPE 8",
+   "format": "EMOM, 5-station rotation x 4 rounds",
+   "workRest": "every minute on the minute x 20 · ~40 s work, rest the rest",
    "items": [
-    { "name": "A1 · Tonal barbell deadlift x5", "detail": "start 160 lb; add 10 lb each round while every rep is clean; record your top set" },
-    { "name": "A2 · Double KB front squat 2x45 x6", "detail": "elbows in, full depth, stand up fast" }
+    { "name": "Min 1 · Bulgarian split squat, LEFT leg forward, 2x45 at your sides x8", "detail": "back foot on the Tonal bench, drop the back knee to an inch off the floor" },
+    { "name": "Min 2 · Bulgarian split squat, RIGHT leg forward, 2x45 x8", "detail": "same depth as the left" },
+    { "name": "Min 3 · Tonal lat pulldown x12", "detail": "start 90 lb; pull the bar to the top of the chest, 1-count squeeze" },
+    { "name": "Min 4 · Curtsy lunge holding the 52 DB at the chest x6/side", "detail": "step back and across, hips square, alternate legs" },
+    { "name": "Min 5 · Plank single-arm row with the 52 DB x8/side", "detail": "wide feet, hips flat, no twisting" }
    ],
-   "text": "This is the strength half. Leave one good rep in the tank on every set. Write down your top deadlift weight."
+   "text": "This is the muscle half. If the split squats get you past 45 seconds, drop to x6 and keep the clock. Write down your pulldown weight."
   },
   {
-   "id": "upper",
+   "id": "quarters",
    "kind": "main",
-   "title": "BLOCK B · UPPER STRENGTH · EVERY 2:30 × 5 ROUNDS · 12:30",
-   "meta": "5 ROUNDS · start a set every 2:30 · press, pull, push",
-   "format": "every-2:30 tri-set",
-   "workRest": "every 2:30 x 5 · ~1:15 work, ~1:15 rest",
+   "title": "BLOCK B · FAST QUARTERS · 6 x 0.25 MI @ 9.0 · ~16 MIN",
+   "meta": "6 REPEATS · 1:00 walk between · hold 9.0 on every one",
+   "format": "interval-primary run repeats",
+   "workRest": "6 x (0.25 mi @ 9.0 console + 1:00 walk @ 3.0)",
    "items": [
-    { "name": "B1 · Double KB strict press 2x45 x5", "detail": "no leg drive, squeeze glutes, lock out overhead" },
-    { "name": "B2 · Tonal seated row x10", "detail": "start 70 lb; 1-count squeeze at the ribs" },
-    { "name": "B3 · Push-ups x12", "detail": "chest to the floor; go to the knees for the last few if needed, never stop" }
+    { "name": "RUN 0.25 mi @ 9.0 console", "detail": "about 6:30/mi on the watch; tall, short quick steps, about 170 a minute" },
+    { "name": "WALK 1:00 @ 3.0", "detail": "hands on the head, breathe down" },
+    { "name": "Repeat 6 times", "detail": "if rep 6 feels easy, run it at 9.5" }
    ],
-   "text": "If the 2x45 press stalls below 5, finish the set as push presses and note it."
-  },
-  {
-   "id": "engine",
-   "kind": "main",
-   "title": "BLOCK C · THE ENGINE · 5 ROUNDS FOR TIME · ~15:00",
-   "meta": "5 ROUNDS · one clock, no rest · record total time",
-   "format": "for-time run + ballistic couplet (harvest: KB + bodyweight + treadmill sprint)",
-   "workRest": "continuous · 5 x (run + swings + burpees) · target under 15:00",
-   "items": [
-    { "name": "RUN 0.25 mi @ 8.5 console", "detail": "about 6:50/mi on the watch; short fast steps" },
-    { "name": "Two-hand swing with the 60 x15", "detail": "hard hinge, snap the hips, bell to chest height" },
-    { "name": "Burpees x8", "detail": "chest to the floor, jump at the top" }
-  ],
-   "text": "This is the fat-loss half. Hold 8.5 on every run leg. Swings unbroken. Record total time."
+   "text": "This is the fat-loss half: 1.5 miles fast. Every repeat at 9.0, none slower. Record whether rep 6 went to 9.5."
   },
   {
    "id": "core",
    "kind": "finisher",
    "title": "MIDLINE · 3 ROUNDS · 8 MIN",
-   "meta": "3 ROUNDS · rest 20 s between rounds · carry, anti-rotation, anti-extension",
+   "meta": "3 ROUNDS · rest 20 s between rounds · rotation, anti-extension, side",
    "items": [
-    { "name": "Suitcase march with the 60, 0:40/side", "detail": "tall, no lean, knees high" },
-    { "name": "Half-kneeling Pallof press on the Tonal x10/side", "detail": "start 30 lb, 2-count hold arms out" },
-    { "name": "Dead bug x8/side", "detail": "slow, low back pinned to the floor" }
+    { "name": "Half-kneeling cable chop on the Tonal x10/side", "detail": "start 30 lb; high to low across the body, hips stay still" },
+    { "name": "Resisted leg lowering on the Tonal x10", "detail": "start 15 lb on the ankles, low back pinned" },
+    { "name": "Side plank 0:30/side", "detail": "top hip high, straight line head to heel" }
    ],
-   "text": "Record the Pallof weight."
+   "text": "Record the chop weight."
   },
   {
    "id": "cooldown",
    "kind": "cooldown",
    "title": "COOLDOWN · 4 MIN",
    "meta": "ONE PASS",
-   "text": "Walk 2:00 @ 3.0, then 90-90 hip stretch 0:45/side and a child's pose with the arms long. Weigh in tomorrow morning, same time, same scale."
+   "text": "Walk 2:00 @ 3.0, then couch stretch 0:45/side for the hip flexors after the split squats and a hanging lat stretch off the Tonal bar. Weigh in tomorrow morning, same time, same scale."
   }
  ],
- "timer": { "emomUnit": "engine rounds completed (of 5)", "emomGreen": "5", "emomYellow": "4" }
+ "timer": { "emomUnit": "EMOM rounds completed (of 4)", "emomGreen": "4", "emomYellow": "3" }
 }

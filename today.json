@@ -1,77 +1,130 @@
 {
- "date": "2026-12-07",
- "weekday": "Monday",
- "title": "SINGLE LEG + BACK · THEN FAST QUARTERS · 60:00",
- "vibe": "GREEN · 60 MIN · HARD, BASIC, NO HINGE",
- "why": "Yesterday was deadlifts and swings, so today the legs work one at a time and the back pulls, with no heavy hinge. Then six fast quarter miles at 9.0, half a click past the 8.5 you held yesterday.",
- "estMin": 60,
+ "date": "2026-12-08",
+ "weekday": "Tuesday",
+ "title": "PRESS + PULL LADDERS · THEN THE CARRY ENGINE · 45:00",
+ "vibe": "GREEN · 45 MIN · HARD, BASIC, NO FAST RUNNING",
+ "why": "Legs did split squats and 1.5 fast miles yesterday, so today the upper body does the heavy work: pressing, rowing and push-ups on a 2-3-5 ladder. Then the engine is loaded carries and steep incline walking, which works the heart hard without pounding the legs again.",
+ "estMin": 45,
  "blocks": [
   {
    "id": "warmup",
    "kind": "warmup",
-   "title": "WARM-UP · 8 MIN · ANKLES, KNEES, HIPS, SHOULDERS",
-   "meta": "ONE PASS · Moves Method Day B",
+   "title": "WARM-UP · 6 MIN · SHOULDERS, SPINE, WRISTS",
+   "meta": "ONE PASS · Moves Method Day A",
    "items": [
-    { "name": "Treadmill jog 2:00 @ 6.0", "detail": "quick, short steps" },
-    { "name": "Ankle rolls in a deep squat x10/side", "detail": "hold the door frame or the Tonal if needed" },
-    { "name": "Toe squats 0:30", "detail": "kneel back on curled toes" },
-    { "name": "Knee drives x10/side", "detail": "stand tall, drive the knee to the chest" },
-    { "name": "Single-leg balance 0:20/side", "detail": "eyes closed for the last 10 seconds" },
-    { "name": "Side step-ups on the Tonal bench x8/side", "detail": "bodyweight, slow down" },
-    { "name": "Shoulder extensions x10 + scapular push-ups x10", "detail": "" },
-    { "name": "Ramp sets: Bulgarian split squat bodyweight x5/side · Tonal lat pulldown x8 light", "detail": "find the pulldown weight here" }
+    {
+     "name": "Treadmill walk 1:30 @ 3.5, 6% incline",
+     "detail": "arms swinging loose"
+    },
+    {
+     "name": "Shoulder dislocates with the Tonal bar or a band x10",
+     "detail": "wide grip, slow"
+    },
+    {
+     "name": "Thoracic rotations on all fours x8/side",
+     "detail": "hand behind the head, open the elbow to the ceiling"
+    },
+    {
+     "name": "Jefferson curl, empty hands x6",
+     "detail": "roll down one vertebra at a time"
+    },
+    {
+     "name": "Wrist rocks on all fours x10",
+     "detail": "forward and back, palms flat"
+    },
+    {
+     "name": "Ramp: double KB press 2x45 x2 · one-arm row 52 x3/side · push-up on the bells x3",
+     "detail": "one ladder rung at half speed, then the clock starts"
+    }
    ],
-   "text": "Set up before the clock: Tonal bench behind you for the split squats, 2x45 beside it, 52 DB out, lat bar on the high arms."
+   "text": "Set up before the clock: 2x45 on the floor, 52 DB beside the Tonal bench, 60 KB and 35 KB by the treadmill."
   },
   {
-   "id": "legs-back",
+   "id": "ladders",
    "kind": "main",
-   "title": "BLOCK A · SINGLE LEG + BACK · EMOM 20 MIN",
-   "meta": "4 ROUNDS of 5 stations · a new station every minute · 20 SETS · RPE 8",
-   "format": "EMOM, 5-station rotation x 4 rounds",
-   "workRest": "every minute on the minute x 20 · ~40 s work, rest the rest",
+   "title": "BLOCK A · PRESS + PULL LADDERS · 2-3-5 · 16 MIN",
+   "meta": "4 LADDERS in 16:00 (GREEN) · 3 LADDERS (YELLOW) · each ladder = rungs of 2, 3, then 5 reps · RPE 8",
+   "format": "ascending ladder 2-3-5, 3 stations, repeated",
+   "workRest": "rest only between rungs (about the time it takes to switch bells), 1:00 after each full ladder",
    "items": [
-    { "name": "Min 1 · Bulgarian split squat, LEFT leg forward, 2x45 at your sides x8", "detail": "back foot on the Tonal bench, drop the back knee to an inch off the floor" },
-    { "name": "Min 2 · Bulgarian split squat, RIGHT leg forward, 2x45 x8", "detail": "same depth as the left" },
-    { "name": "Min 3 · Tonal lat pulldown x12", "detail": "start 90 lb; pull the bar to the top of the chest, 1-count squeeze" },
-    { "name": "Min 4 · Curtsy lunge holding the 52 DB at the chest x6/side", "detail": "step back and across, hips square, alternate legs" },
-    { "name": "Min 5 · Plank single-arm row with the 52 DB x8/side", "detail": "wide feet, hips flat, no twisting" }
+    {
+     "name": "Double KB strict press, 2x45",
+     "detail": "bring the bells to the rack once per rung, then press the rung count; ribs down, squeeze the glutes, lock out by the ears"
+    },
+    {
+     "name": "One-arm supported row, 52 DB, each side",
+     "detail": "free hand on the Tonal bench, pull the elbow to the hip, pause at the top"
+    },
+    {
+     "name": "Push-up with hands on the 2x45 handles",
+     "detail": "chest between the bells, full lockout; drop to knees on the 5 rung only if the form breaks"
+    }
    ],
-   "text": "This is the muscle half. If the split squats get you past 45 seconds, drop to x6 and keep the clock. Write down your pulldown weight."
+   "text": "One ladder: 2 presses, 2 rows/side, 2 push-ups, then 3 of each, then 5 of each. That is 10 presses, 10 rows a side and 10 push-ups per ladder. Four ladders is 40 of each. Write down how many full ladders you finished."
   },
   {
-   "id": "quarters",
+   "id": "carry-engine",
    "kind": "main",
-   "title": "BLOCK B · FAST QUARTERS · 6 x 0.25 MI @ 9.0 · ~16 MIN",
-   "meta": "6 REPEATS · 1:00 walk between · hold 9.0 on every one",
-   "format": "interval-primary run repeats",
-   "workRest": "6 x (0.25 mi @ 9.0 console + 1:00 walk @ 3.0)",
+   "title": "BLOCK B · THE CARRY ENGINE · 4 ROUNDS FOR TIME · CAP 15:00",
+   "meta": "4 ROUNDS · target under 14:00 · no rest planned, walk to the next station",
+   "format": "for-time carry and incline-walk engine",
+   "workRest": "continuous, 4 rounds, clock running",
    "items": [
-    { "name": "RUN 0.25 mi @ 9.0 console", "detail": "about 6:30/mi on the watch; tall, short quick steps, about 170 a minute" },
-    { "name": "WALK 1:00 @ 3.0", "detail": "hands on the head, breathe down" },
-    { "name": "Repeat 6 times", "detail": "if rep 6 feels easy, run it at 9.5" }
+    {
+     "name": "Incline walk 1:30 @ 3.6 mph, 12% incline",
+     "detail": "no holding the rails, hands pump"
+    },
+    {
+     "name": "Double KB front rack carry, 2x45, 40 steps",
+     "detail": "bells high on the chest, elbows in, breathe behind the brace"
+    },
+    {
+     "name": "Uneven farmer carry, 60 KB in one hand + 52 DB in the other, 40 steps",
+     "detail": "switch hands every round, stand dead straight, no leaning"
+    },
+    {
+     "name": "Burpee over the 2x45 x6",
+     "detail": "chest to the floor, jump the feet in, hop sideways over the bells"
+    },
+    {
+     "name": "Waiter walk, 35 KB overhead, 20 steps/side",
+     "detail": "arm locked, bicep by the ear, bottom of the bell up to the ceiling"
+    }
    ],
-   "text": "This is the fat-loss half: 1.5 miles fast. Every repeat at 9.0, none slower. Record whether rep 6 went to 9.5."
+   "text": "This is the fat-loss half. It is hard because nothing goes down until the round is done. Record your total time and whether you held 3.6 at 12% on every walk."
   },
   {
    "id": "core",
    "kind": "finisher",
-   "title": "MIDLINE · 3 ROUNDS · 8 MIN",
-   "meta": "3 ROUNDS · rest 20 s between rounds · rotation, anti-extension, side",
+   "title": "MIDLINE · 2 ROUNDS · 6 MIN",
+   "meta": "2 ROUNDS · rest 20 s between rounds · anti-extension, side, anti-rotation",
    "items": [
-    { "name": "Half-kneeling cable chop on the Tonal x10/side", "detail": "start 30 lb; high to low across the body, hips stay still" },
-    { "name": "Resisted leg lowering on the Tonal x10", "detail": "start 15 lb on the ankles, low back pinned" },
-    { "name": "Side plank 0:30/side", "detail": "top hip high, straight line head to heel" }
+    {
+     "name": "Reverse crunch holding the 35 KB overhead x10",
+     "detail": "bell locked over the chest, curl the knees to the elbows, lower slow, low back pinned"
+    },
+    {
+     "name": "Copenhagen side plank, top leg on the Tonal bench, 0:20/side",
+     "detail": "bottom knee bent if needed, hips high"
+    },
+    {
+     "name": "Bear crawl hold with shoulder taps x10/side",
+     "detail": "knees an inch off the floor, hips do not rock"
+    }
    ],
-   "text": "Record the chop weight."
+   "text": "Slow and controlled. This is the part that keeps the back happy after a carrying day."
   },
   {
    "id": "cooldown",
    "kind": "cooldown",
-   "title": "COOLDOWN · 4 MIN",
+   "title": "COOLDOWN · 3 MIN",
    "meta": "ONE PASS",
-   "text": "Walk 2:00 @ 3.0, then couch stretch 0:45/side for the hip flexors after the split squats and a hanging lat stretch off the Tonal bar. Weigh in tomorrow morning, same time, same scale."
+   "text": "Walk 1:00 @ 3.0 flat, then doorway chest stretch 0:30/side and child's pose with a side reach 0:30/side. Weigh in tomorrow morning, same time, same scale."
   }
  ],
- "timer": { "emomUnit": "EMOM rounds completed (of 4)", "emomGreen": "4", "emomYellow": "3" }
+ "timer": {
+  "emomUnit": "full ladders completed in 16:00",
+  "emomGreen": "4",
+  "emomYellow": "3"
+ }
 }

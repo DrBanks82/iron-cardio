@@ -1,115 +1,127 @@
 {
- "date": "2026-12-09",
- "weekday": "Wednesday",
- "title": "THE TACTICAL LEG GAUNTLET · 6 LAPS · 60:00",
- "vibe": "GREEN · 60 MIN · HARD, LEGS + RUN, PILE IT ON",
- "why": "Upper body and carries took yesterday, and the legs have had two days off heavy work, so today the legs carry the load and the run comes back fast. One long clock, a quarter mile run to open every lap, then five leg stations from the muscle-building book and military PT. The core work at the end protects the back after a big leg day.",
+ "date": "2026-12-10",
+ "weekday": "Thursday",
+ "title": "THE DEVIL'S TOWER · UPPER CHIPPER FOR TIME · 60:00",
+ "vibe": "GREEN · 60 MIN · HARD, UPPER + PULL, LEGS GET A BREAK FROM SPEED",
+ "why": "Yesterday the legs and the fast quarters did the work, and you can still feel them, so today the shoulders, back and arms carry the load and the treadmill is a steep power walk instead of a run. One clock, one long list worked top to bottom, pulled from CrossFit dumbbell workouts: devil presses, man makers and cable pulls, with a hill walk between floors to keep the engine high without pounding the legs.",
  "estMin": 60,
  "blocks": [
   {
    "id": "warmup",
    "kind": "warmup",
-   "title": "WARM-UP · 8 MIN · ANKLES, KNEES, HIPS",
-   "meta": "ONE PASS · Moves Method Day B",
+   "title": "WARM-UP · 9 MIN · SHOULDERS, SPINE, WRISTS",
+   "meta": "ONE PASS · Moves Method Day A",
    "items": [
     {
-     "name": "Treadmill walk 2:00 @ 3.5, 4% incline, last 0:30 jog @ 5.5",
-     "detail": "easy, let the breathing come up"
+     "name": "Treadmill walk 2:00 @ 3.5, ramp to 8% incline",
+     "detail": "easy, arms swinging, let the breathing come up"
     },
     {
-     "name": "Toe squats x8",
-     "detail": "sit back on the heels with the toes tucked, rise and lower slowly"
+     "name": "Squat overhead reach-out x8",
+     "detail": "sit into a comfortable squat, reach both arms long overhead, then forward, ribs down"
     },
     {
-     "name": "Ankle rolls in a deep squat x8/side",
-     "detail": "hold the 35 KB as a counterweight, push the knee over the toes"
+     "name": "Shoulder dislocates with a towel or band x12",
+     "detail": "wide grip, slow arcs overhead and behind, no shrugging"
     },
     {
-     "name": "Knee drives x10/side",
-     "detail": "standing tall, drive the knee to hip height, opposite arm swings"
+     "name": "Thoracic rotations on all fours x8/side",
+     "detail": "hand behind the head, open the elbow to the ceiling, follow it with your eyes"
     },
     {
-     "name": "Side step-up onto the Tonal bench x6/side",
-     "detail": "slow, knee tracks over the middle toe"
+     "name": "Hamstring walkouts x5",
+     "detail": "fold forward, walk the hands out to a plank, walk back, stand tall"
     },
     {
-     "name": "Single-leg balance with a reach 0:20/side",
-     "detail": "reach the free foot forward, side, back"
+     "name": "Wrist rocks 0:30 each way",
+     "detail": "palms down then backs of the hands down, rock gently; the devil presses need these"
     },
     {
-     "name": "Ramp: 1 lap at half speed",
-     "detail": "step-up x2/side, clean squat x3, cossack x3/side, squat to calf raise x5, squat thrust x6"
+     "name": "Ramp: half reps of the first three stations",
+     "detail": "pulldown x6/side light, devil press x2/side, man maker x2"
     }
    ],
-   "text": "Set up before the clock: 60 KB and 2x45 next to the treadmill, 52 DB on the floor beside them. Treadmill already set to 8.8, 1% incline."
+   "text": "Set up before the clock: 52 DB, 2x45 KBs and the 35 KB beside the Tonal. Tonal bench in place, handles on. Treadmill set to 3.8 mph, 10% incline."
   },
   {
    "id": "main",
    "kind": "main",
-   "title": "THE GAUNTLET · AMRAP 35:00 · RUN + 5 STATIONS",
-   "meta": "6 LAPS in 35:00 (GREEN) · 4 LAPS (YELLOW) · 5 is a solid day · RPE 8-9",
-   "format": "AMRAP gauntlet, run leg opens every lap",
-   "workRest": "continuous, 35:00 clock, rest only as needed inside the stations",
+   "title": "THE DEVIL'S TOWER · FOR TIME · 36:00 CAP · 8 FLOORS",
+   "meta": "ONE PASS, all 8 floors and 5 walk legs, in 36:00 (GREEN) · YELLOW: cut every rep count by a third · RPE 8-9",
+   "format": "for-time chipper (tower), incline power-walk legs between floors",
+   "workRest": "continuous, one 36:00 clock, break the sets however you need",
    "items": [
     {
-     "name": "RUN 0.25 mi @ 8.8 console, 1% incline",
-     "detail": "every lap starts here; laps 5 and 6 go to 9.0 if you have it"
+     "name": "LEG · Incline power walk 0.15 mi @ 3.8 mph, 10%",
+     "detail": "opens the tower and comes back between every pair of floors (5 legs total, about 2:20 each); hands off the rails, drive the arms"
     },
     {
-     "name": "Racked step-up onto the Tonal bench, 2x45, x6/side",
-     "detail": "bells in the rack, whole foot on the bench, drive through the heel, step down slow; finish all 6 on one leg, then switch"
+     "name": "Tonal alternating lat pulldown x30 (15/side)",
+     "detail": "start near 70 lb and find the weight that makes rep 12 hard; elbow to the back pocket, chest up, 2-count return"
     },
     {
-     "name": "Double KB clean squat, 2x45, x8",
-     "detail": "clean both bells to the rack, front squat, stand; clean again every rep"
+     "name": "Single-arm devil press, 52 DB, x20 (10/side)",
+     "detail": "chest to the floor beside the bell, step or hop the feet in, and bring the bell from the floor to overhead in one fast hip-driven move; switch hands every rep"
     },
     {
-     "name": "Cossack squat, 52 DB held at the chest, x6/side",
-     "detail": "wide stance, sit all the way down into one hip, the other leg straight with the toes up, stay low as you shift across"
+     "name": "Tonal face pull x40",
+     "detail": "rope, pull to the eyebrows, thumbs back, hold one count; start near 40 lb"
     },
     {
-     "name": "Squat to calf raise, 2x45 at the sides, x12",
-     "detail": "full squat, stand, rise to the toes and pause one count at the top"
+     "name": "Man maker, 2x45 KB, x12",
+     "detail": "WILDCARD from CrossFit. Hands on the bells, body long and straight: one push-up, pull the left bell to the hip, pull the right bell to the hip, step the feet in, bring both bells to the shoulders, squat, drive them overhead. That is one rep"
     },
     {
-     "name": "Alternate squat thrust x20 (10/side)",
-     "detail": "WILDCARD from military PT: hands on the floor, hips level, jump one foot up beside the hand, switch fast"
+     "name": "Single-arm seated strict press, 35 KB, x30 (15/side)",
+     "detail": "sit tall on the Tonal bench, no leg drive, lock out over the ear, lower slow"
+    },
+    {
+     "name": "Tonal Y pull x20",
+     "detail": "arms long, pull up and out into a Y, thumbs up, light (start near 20 lb), shoulder blades back and down"
+    },
+    {
+     "name": "Single-arm KB overhead squat, 35 KB, x16 (8/side)",
+     "detail": "lock the bell overhead, eyes on it, sit only as deep as the shoulder stays stacked; easy on the legs, hard on the shoulder"
+    },
+    {
+     "name": "Butterfly sit-up x50",
+     "detail": "soles of the feet together, knees out, touch the floor behind your head and then past your feet"
     }
    ],
-   "text": "One lap: run the quarter, then the five stations in order, then straight back on the treadmill. Each lap is about 1:45 of running and 4 minutes of leg work. Write down how many full laps you finished, the speed you held, and where you landed in the last lap when the clock hit 35:00."
+   "text": "Order: walk, floors 1 and 2, walk, floors 3 and 4, walk, floors 5 and 6, walk, floors 7 and 8, last walk to finish the clock. Write down your finish time (or where you were at 36:00), the Tonal weights you used, and how many sets you broke the man makers into."
   },
   {
    "id": "core",
    "kind": "finisher",
-   "title": "MIDLINE · 3 ROUNDS · 9 MIN",
-   "meta": "3 ROUNDS · rest 20 s between rounds · anti-rotation, back extension, anti-extension",
+   "title": "MIDLINE · 3 ROUNDS · 8 MIN",
+   "meta": "3 ROUNDS · rest 20 s between rounds · anti-rotation, anti-extension, upper back",
    "items": [
     {
-     "name": "Bird dog with a 5-second hold x6/side",
-     "detail": "on all fours, reach the arm and opposite leg long, hold 5, do not let the hips rotate"
+     "name": "Tonal half-kneeling lift x8/side",
+     "detail": "inside knee down, pull low to high across the body, hips stay square to the machine"
     },
     {
-     "name": "Superhero hold 0:20",
-     "detail": "face down, arms and legs lifted, squeeze the glutes, long neck"
+     "name": "Sprinter crunch x10/side",
+     "detail": "lying flat, drive one knee up as the opposite elbow comes to meet it, like a sprinting arm, lower slow"
     },
     {
-     "name": "V-up x10",
-     "detail": "bend the knees if you need to; touch the shins, lower slow"
+     "name": "W hold 0:25",
+     "detail": "face down, elbows bent into a W, lift the arms and chest an inch, squeeze between the shoulder blades"
     }
    ],
-   "text": "Slow and strict. A leg day loads the hips and low back; this is what keeps them happy tomorrow."
+   "text": "Slow and strict. The shoulders took a beating; this keeps the trunk and upper back honest."
   },
   {
    "id": "cooldown",
    "kind": "cooldown",
    "title": "COOLDOWN · 4 MIN",
    "meta": "ONE PASS",
-   "text": "Walk 1:30 @ 3.0 flat. Then couch stretch 0:30/side and 90-90 hip stretch 0:30/side. Drink water before the next meeting."
+   "text": "Walk 1:30 @ 3.0 flat. Then doorway chest stretch 0:30/side, child's pose with the arms walked to each side 0:30/side. Drink water."
   }
  ],
  "timer": {
-  "emomUnit": "full laps completed in 35:00",
-  "emomGreen": "6",
-  "emomYellow": "4"
+  "emomUnit": "minutes to finish all 8 floors (36:00 cap)",
+  "emomGreen": "36",
+  "emomYellow": "36"
  }
 }

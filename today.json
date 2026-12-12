@@ -1,127 +1,129 @@
 {
- "date": "2026-12-10",
- "weekday": "Thursday",
- "title": "THE DEVIL'S TOWER · UPPER CHIPPER FOR TIME · 60:00",
- "vibe": "GREEN · 60 MIN · HARD, UPPER + PULL, LEGS GET A BREAK FROM SPEED",
- "why": "Yesterday the legs and the fast quarters did the work, and you can still feel them, so today the shoulders, back and arms carry the load and the treadmill is a steep power walk instead of a run. One clock, one long list worked top to bottom, pulled from CrossFit dumbbell workouts: devil presses, man makers and cable pulls, with a hill walk between floors to keep the engine high without pounding the legs.",
+ "date": "2026-12-12",
+ "weekday": "Saturday",
+ "title": "THE ODD-OBJECT MEDLEY · STRONGMAN EMOM 36 · 60:00",
+ "vibe": "GREEN · 60 MIN · HARD, HINGE + BACK, HILL SPRINTS ON THE MINUTE",
+ "why": "Upper body carried Thursday and you ran yesterday, and the hips and hamstrings have not been loaded heavy since last Saturday's deadlifts, so today is a back-of-the-body day. The stations come from strongman odd-object training: bear-hug loads, shouldered good mornings and heavy pulls, done every minute on the minute with a short uphill sprint each round. The incline gives you the speed work with less pounding on the legs.",
  "estMin": 60,
  "blocks": [
   {
    "id": "warmup",
    "kind": "warmup",
-   "title": "WARM-UP · 9 MIN · SHOULDERS, SPINE, WRISTS",
-   "meta": "ONE PASS · Moves Method Day A",
+   "title": "WARM-UP · 9 MIN · HAMSTRINGS, HIPS, SPINE",
+   "meta": "ONE PASS · Moves Method Day A (hips and hamstrings side)",
    "items": [
     {
-     "name": "Treadmill walk 2:00 @ 3.5, ramp to 8% incline",
-     "detail": "easy, arms swinging, let the breathing come up"
+     "name": "Treadmill walk 2:00 @ 3.5, ramp to 6% incline",
+     "detail": "easy, then leave the incline at 6% for the sprints"
     },
     {
-     "name": "Squat overhead reach-out x8",
-     "detail": "sit into a comfortable squat, reach both arms long overhead, then forward, ribs down"
+     "name": "Jefferson curl x6, light (35 KB or empty hands)",
+     "detail": "stand on a step, roll down one vertebra at a time, roll back up; slow and light, this is a stretch, not a lift"
     },
     {
-     "name": "Shoulder dislocates with a towel or band x12",
-     "detail": "wide grip, slow arcs overhead and behind, no shrugging"
+     "name": "Single-leg good morning x6/side",
+     "detail": "hands behind the head, hinge on one leg, back leg reaches long"
     },
     {
-     "name": "Thoracic rotations on all fours x8/side",
-     "detail": "hand behind the head, open the elbow to the ceiling, follow it with your eyes"
+     "name": "Active pigeon x5/side",
+     "detail": "from pigeon, press the front shin down and lift the hips an inch, then sink"
     },
     {
-     "name": "Hamstring walkouts x5",
-     "detail": "fold forward, walk the hands out to a plank, walk back, stand tall"
+     "name": "90-90 hip switches x8",
+     "detail": "sit tall, swing both knees side to side without hands if you can"
     },
     {
-     "name": "Wrist rocks 0:30 each way",
-     "detail": "palms down then backs of the hands down, rock gently; the devil presses need these"
+     "name": "Horse-stance squat hold 0:30 + 5 slow pulses",
+     "detail": "wide stance, knees out over the toes, chest up"
     },
     {
      "name": "Ramp: half reps of the first three stations",
-     "detail": "pulldown x6/side light, devil press x2/side, man maker x2"
+     "detail": "sumo deadlift x5 light, bear-hug lap load x2, shouldered good morning x3"
     }
    ],
-   "text": "Set up before the clock: 52 DB, 2x45 KBs and the 35 KB beside the Tonal. Tonal bench in place, handles on. Treadmill set to 3.8 mph, 10% incline."
+   "text": "Set up before the clock: Tonal bar on, sumo stance marked; 60 KB, 52 DB, 2x45 KBs on the floor; treadmill at 8.0 mph, 6% incline with the belt off until round 1."
   },
   {
    "id": "main",
    "kind": "main",
-   "title": "THE DEVIL'S TOWER · FOR TIME · 36:00 CAP · 8 FLOORS",
-   "meta": "ONE PASS, all 8 floors and 5 walk legs, in 36:00 (GREEN) · YELLOW: cut every rep count by a third · RPE 8-9",
-   "format": "for-time chipper (tower), incline power-walk legs between floors",
-   "workRest": "continuous, one 36:00 clock, break the sets however you need",
+   "title": "THE ODD-OBJECT MEDLEY · EMOM 36 · 6 STATIONS × 6 ROUNDS",
+   "meta": "6 ROUNDS of 6 stations = 36 minutes (GREEN) · YELLOW: 4 ROUNDS = 24 minutes · work about 35-40 s, rest the rest of the minute · RPE 8-9",
+   "format": "EMOM 36 (rotating 6-station strongman medley with a hill-sprint station)",
+   "workRest": "every minute on the minute; station 1 starts at 0:00, station 2 at 1:00, and so on; round 2 starts at 6:00",
    "items": [
     {
-     "name": "LEG · Incline power walk 0.15 mi @ 3.8 mph, 10%",
-     "detail": "opens the tower and comes back between every pair of floors (5 legs total, about 2:20 each); hands off the rails, drive the arms"
+     "name": "MIN 1 · Tonal sumo deadlift x8",
+     "detail": "start at 150 lb and climb 10 lb a round while rep 8 stays crisp; wide stance, toes out, push the floor apart, hips and chest rise together"
     },
     {
-     "name": "Tonal alternating lat pulldown x30 (15/side)",
-     "detail": "start near 70 lb and find the weight that makes rep 12 hard; elbow to the back pocket, chest up, 2-count return"
+     "name": "MIN 2 · Bear-hug lap load, 60 KB, x6",
+     "detail": "the strongman floor-to-shoulder done with the bell: squat down, hug the bell by its body, pull it to your lap, then stand hard and crush it to your chest; set it down under control each rep"
     },
     {
-     "name": "Single-arm devil press, 52 DB, x20 (10/side)",
-     "detail": "chest to the floor beside the bell, step or hop the feet in, and bring the bell from the floor to overhead in one fast hip-driven move; switch hands every rep"
+     "name": "MIN 3 · Shouldered good morning, 52 DB, x8",
+     "detail": "DB lying across one shoulder, soft knees, hinge until your chest is near parallel, drive the hips through; switch shoulders every round"
     },
     {
-     "name": "Tonal face pull x40",
-     "detail": "rope, pull to the eyebrows, thumbs back, hold one count; start near 40 lb"
+     "name": "SPRINT · MIN 4 · Hill sprint 0:35 @ 8.0 mph, 6% incline",
+     "detail": "straddle the rails, step on at :00, sprint, straddle off at :35, walk to the bells; rounds 5 and 6 at 8.5 mph; short, quick steps"
     },
     {
-     "name": "Man maker, 2x45 KB, x12",
-     "detail": "WILDCARD from CrossFit. Hands on the bells, body long and straight: one push-up, pull the left bell to the hip, pull the right bell to the hip, step the feet in, bring both bells to the shoulders, squat, drive them overhead. That is one rep"
+     "name": "MIN 5 · Gorilla row, 2x45 KB, x6/side",
+     "detail": "wide stance, hinged over both bells, row one while pressing the other into the floor, alternate; hips stay square to the floor"
     },
     {
-     "name": "Single-arm seated strict press, 35 KB, x30 (15/side)",
-     "detail": "sit tall on the Tonal bench, no leg drive, lock out over the ear, lower slow"
-    },
-    {
-     "name": "Tonal Y pull x20",
-     "detail": "arms long, pull up and out into a Y, thumbs up, light (start near 20 lb), shoulder blades back and down"
-    },
-    {
-     "name": "Single-arm KB overhead squat, 35 KB, x16 (8/side)",
-     "detail": "lock the bell overhead, eyes on it, sit only as deep as the shoulder stays stacked; easy on the legs, hard on the shoulder"
-    },
-    {
-     "name": "Butterfly sit-up x50",
-     "detail": "soles of the feet together, knees out, touch the floor behind your head and then past your feet"
+     "name": "MIN 6 · Tonal straight-arm pulldown x12",
+     "detail": "a standing cable pullover; start at 40 lb; arms long, sweep the handles from eye height to your thighs, ribs down; the wildcard lat finisher before the next round"
     }
    ],
-   "text": "Order: walk, floors 1 and 2, walk, floors 3 and 4, walk, floors 5 and 6, walk, floors 7 and 8, last walk to finish the clock. Write down your finish time (or where you were at 36:00), the Tonal weights you used, and how many sets you broke the man makers into."
+   "text": "The deadlift and the bear-hug load are the heavy ones; if a round runs past 0:40, cut that station by 2 reps rather than skipping the rest. Write down the sumo deadlift weight you finish at."
   },
   {
    "id": "core",
    "kind": "finisher",
-   "title": "MIDLINE · 3 ROUNDS · 8 MIN",
-   "meta": "3 ROUNDS · rest 20 s between rounds · anti-rotation, anti-extension, upper back",
+   "title": "MIDLINE · 8 MIN · ANTI-ROTATION, CARRY, LOWER ABS",
+   "meta": "3 ROUNDS · rest 20 s between rounds",
    "items": [
     {
-     "name": "Tonal half-kneeling lift x8/side",
-     "detail": "inside knee down, pull low to high across the body, hips stay square to the machine"
+     "name": "Bear-position drag-through, 35 KB, x8/side",
+     "detail": "on hands and toes with knees an inch off the floor, reach under and drag the bell across to the other side; hips stay level"
     },
     {
-     "name": "Sprinter crunch x10/side",
-     "detail": "lying flat, drive one knee up as the opposite elbow comes to meet it, like a sprinting arm, lower slow"
+     "name": "Single-arm rack march, 60 KB, 20 steps/side",
+     "detail": "bell racked at one shoulder, march slowly with high knees, stay perfectly upright; switch sides"
     },
     {
-     "name": "W hold 0:25",
-     "detail": "face down, elbows bent into a W, lift the arms and chest an inch, squeeze between the shoulder blades"
+     "name": "Lying leg raise x12",
+     "detail": "low back pressed down, legs lower slowly over 3 counts, stop where the back would lift"
     }
    ],
-   "text": "Slow and strict. The shoulders took a beating; this keeps the trunk and upper back honest."
+   "text": "Slow and strict. This is where the low back gets its armor."
   },
   {
    "id": "cooldown",
    "kind": "cooldown",
    "title": "COOLDOWN · 4 MIN",
    "meta": "ONE PASS",
-   "text": "Walk 1:30 @ 3.0 flat. Then doorway chest stretch 0:30/side, child's pose with the arms walked to each side 0:30/side. Drink water."
+   "items": [
+    {
+     "name": "Walk 2:00 @ 3.0, 0% incline",
+     "detail": "nose breathing, let the heart rate come down"
+    },
+    {
+     "name": "Couch stretch 0:30/side",
+     "detail": "back knee against the wall or couch, squeeze the glute"
+    },
+    {
+     "name": "Seated forward fold 0:45",
+     "detail": "soft knees, let the hamstrings let go"
+    }
+   ],
+   "text": "Then food and water. Report the sumo deadlift top weight, rounds finished, sprint speed held, and RPE."
   }
  ],
  "timer": {
-  "emomUnit": "minutes to finish all 8 floors (36:00 cap)",
+  "emomUnit": "minutes (6 stations per round)",
   "emomGreen": "36",
-  "emomYellow": "36"
+  "emomYellow": "24"
  }
 }

@@ -1,66 +1,128 @@
 {
- "date": "2026-12-13",
- "weekday": "Sunday",
- "title": "THE GIREVOY STAIRS · SQUAT + PUSH LADDERS · 60:00",
- "vibe": "GREEN · 60 MIN · HARD, LEGS FRONT-SIDE + PUSH, KETTLEBELL SPORT, NO FAST RUNNING",
- "why": "Yesterday loaded the back of the body (deadlifts, good mornings, rows) and you sprinted, so today flips to the front: squats and pushing, with no heavy hinge and no fast running. The stations come from kettlebell sport (girevoy): the double jerk, the transformer squat, the somersault squat. The shape is a descending ladder into an ascending one, a different clock from yesterday's every-minute format. Incline power walks keep the heart rate up between rungs without more pounding.",
+ "date": "2026-12-14",
+ "weekday": "Monday",
+ "title": "THE MAKE-UP CLIMB + PULL & PORTAGE GAUNTLET · 60:00",
+ "vibe": "GREEN · 60 MIN · HARD, YESTERDAY'S BLOCK B FIRST, THEN PULL + CARRY LAPS WITH FAST RUN LEGS",
+ "why": "You skipped yesterday's Block B, so it opens today exactly as written while the legs and chest are fresh. Then the session flips to what this week has missed most: pulling and loaded carries. The gauntlet stations come from the muscle-building manual's back day (cross-body row, dead rotational clean, kneeling upright row) and a strongman list of kettlebell carries (suitcase-and-waiter's carry, goblet carioca). No heavy hinge today because Saturday was the deadlift day; the short fast run legs supply the heart-rate spikes you asked for.",
  "estMin": 60,
  "blocks": [
   {
    "id": "warmup",
    "kind": "warmup",
-   "title": "WARM-UP · 9 MIN · SHOULDERS, ANKLES, KNEES",
-   "meta": "ONE PASS · Moves Method Day B (squat day)",
+   "title": "WARM-UP · 8 MIN · SHOULDERS, SPINE, HAMSTRINGS, HIPS",
+   "meta": "ONE PASS · Moves Method Day A (pull day)",
    "items": [
-    {"name": "Treadmill walk 2:00 @ 3.5, ramp to 12% incline", "detail": "leave it at 12% for the walk legs later"},
-    {"name": "Shoulder circles + band or empty-hand pull-aparts 2x20", "detail": "big slow circles both ways, then pull-aparts, shoulder blades together"},
-    {"name": "Shoulder extensions x10", "detail": "hands clasped behind you, lift them away from your back, chest tall"},
-    {"name": "Toe squats 0:30", "detail": "kneel, tuck the toes under, sit back onto the heels; breathe through it"},
-    {"name": "Ankle rolls in the bottom of a squat x8/side", "detail": "sit in a deep squat, shift your weight over one ankle, knee drives past the toes, switch"},
-    {"name": "Single-leg balance + knee drive x8/side", "detail": "stand on one leg, drive the other knee up hard and hold one count"},
-    {"name": "Single-leg squat to box x5/side", "detail": "sit back to the plyo box or Tonal bench on one leg, stand without pushing off"},
-    {"name": "Ramp: transformer squat x4 + double jerk x3, 2x45", "detail": "light and crisp, find your rack position before the clock"}
+    {
+     "name": "Treadmill walk 2:00 @ 3.5, ramp to 3% incline",
+     "detail": "easy, let the shoulders swing"
+    },
+    {
+     "name": "Squat overhead reach-out x8",
+     "detail": "sit in a deep squat, reach both arms long overhead and forward, breathe, stand"
+    },
+    {
+     "name": "Shoulder dislocates with a band or towel x10",
+     "detail": "wide grip, arms straight, over the head and behind, then back"
+    },
+    {
+     "name": "Thoracic rotations from all fours x8/side",
+     "detail": "hand behind the head, elbow to the opposite wrist, then open to the ceiling"
+    },
+    {
+     "name": "Light Jefferson curl x6, 35 KB",
+     "detail": "stand on the Tonal bench or a step, roll down one vertebra at a time, slow up"
+    },
+    {
+     "name": "Hamstring walkouts x5",
+     "detail": "fold forward, walk the hands out to a plank, walk the feet in to the hands with straight legs"
+    },
+    {
+     "name": "Active pigeon 0:30/side",
+     "detail": "front shin across, lift the back knee a little and press the front hip down"
+    },
+    {
+     "name": "Ramp: somersault squat x5 + cross-body row x5/side, light",
+     "detail": "groove both before the clock"
+    }
    ],
-   "text": "Set up before the clock: 2x45 KBs on the floor, 35 KB next to them, Tonal handles on with the arms at chest height, treadmill at 3.8 mph, 12%, belt off."
+   "text": "Set up before the clock: 35 KB, 2x45 KBs, 52 DB, 60 KB on the floor; Tonal handles on at chest height, rope on the second arm for triceps; treadmill at 8.5 mph, 0% incline, belt off."
+  },
+  {
+   "id": "carryover",
+   "kind": "main",
+   "title": "BLOCK B (CARRIED OVER) · THE CLIMB · 2-4-6-8-10 · 14 MIN CAP",
+   "meta": "ONE PASS of 5 rungs: 2-4-6-8-10 reps (GREEN, 30 reps of each station) · finish under 14:00, add a rung of 12 · YELLOW: stop after the 8 rung · RPE 8-9",
+   "format": "ascending ladder 2 to 10, 3 stations, for time inside a cap",
+   "workRest": "move straight through each rung; rest only between rungs",
+   "items": [
+    {
+     "name": "KB somersault squat, 35 KB hugged at the chest",
+     "detail": "rise onto the balls of your feet, knees travel forward over the toes, hips stay pushed forward (do not sit back), lower as far as is comfortable and drive up"
+    },
+    {
+     "name": "Tonal single-arm chest press, staggered stance, each side",
+     "detail": "start at 40 lb; opposite foot forward, punch straight out, hips square; the rung count is per side"
+    },
+    {
+     "name": "Tonal overhead triceps extension with the rope",
+     "detail": "start at 30 lb; face away from the Tonal, elbows by your ears, straighten overhead, slow on the way back"
+    }
+   ],
+   "text": "Exactly yesterday's Block B. One rung: 2 somersault squats, 2 presses each side, 2 extensions, then 4 of each, up to 10. Write down your finish time. Rest 2:00, then the gauntlet."
   },
   {
    "id": "main",
    "kind": "main",
-   "title": "BLOCK A · THE DESCENDING STAIRS · 8 TO 1 · 20 MIN CAP",
-   "meta": "ONE PASS of 8 rungs: 8-7-6-5-4-3-2-1 reps (GREEN, 36 reps of each station) · YELLOW: 6 down to 1 (21 reps each) · 20:00 cap · RPE 8-9",
-   "format": "descending ladder 8 to 1, 3 stations, for time inside a cap, with incline power-walk legs",
-   "workRest": "move straight through each rung; rest only between rungs; walk legs after rung 6 and rung 3",
+   "title": "THE PULL & PORTAGE GAUNTLET · 22 MIN AMRAP LAPS",
+   "meta": "AMRAP 22:00 · GREEN target 4 LAPS · YELLOW 3 LAPS · one lap = 5 stations + 1 run leg · RPE 8-9",
+   "format": "gauntlet AMRAP, 5 bell stations exited by a fast run leg every lap",
+   "workRest": "no planned rest; walk the transitions only",
    "items": [
-    {"name": "Double KB transformer squat, 2x45", "detail": "first half of the rung's reps with the bells in the rack at your chest; then roll the bells back so they sit behind your shoulders, handles in your hands, and do the second half; odd rungs, the extra rep goes in the rack"},
-    {"name": "Double KB jerk, 2x45", "detail": "from the rack: small dip, drive hard with the legs, dip again under the bells, then stand up with arms locked; lower to the rack and go again; the legs do the work, not the shoulders"},
-    {"name": "Tonal standing chest fly", "detail": "start at 30 lb a side; stagger your stance, arms soft, hug a big tree until the handles meet; slow on the way back"},
-    {"name": "WALK LEG · after rung 6 and rung 3 · Incline power walk 1:00 @ 3.8 mph, 12%", "detail": "hands off the rails, quick steps, then straight back to the bells"}
+    {
+     "name": "Single-arm cross-body row, 52 DB x8/side",
+     "detail": "staggered stance, free hand on the Tonal bench; pull the bell up and across toward the opposite hip, pause, lower slow"
+    },
+    {
+     "name": "Dead rotational clean, 35 KB x5/side",
+     "detail": "bell on the floor beside the foot, turn the hips and snap it from a dead stop into the rack on the same side; reset on the floor every rep"
+    },
+    {
+     "name": "KB standing rotation high-to-low, 45 KB x8/side",
+     "detail": "both hands on the horns, start with the bell high beside one ear, chop it diagonally down past the opposite hip as the back foot pivots, then drive it back up; the hips turn, the arms just hold on"
+    },
+    {
+     "name": "Kneeling single-arm upright row, 45 KB x8/side",
+     "detail": "tall kneel, bell hangs in front, pull the elbow high and wide to chin height, lower slow"
+    },
+    {
+     "name": "Goblet carioca, 45 KB, 10 steps left + 10 steps right",
+     "detail": "bell at the chest, cross the back foot behind then in front, hips turning under a still chest; this is the wildcard"
+    },
+    {
+     "name": "RUN LEG · 0.15 mi @ 8.5 mph, 0% incline",
+     "detail": "hands off the rails, quick short steps (about 170 per minute); hop off and start the next lap"
+    }
    ],
-   "text": "One rung: 8 transformer squats, 8 jerks, 8 flys, then 7 of each, and so on down to 1. Write down your finish time (or the rung you reached at 20:00). Rest 2:00 before Block B."
-  },
-  {
-   "id": "main2",
-   "kind": "main",
-   "title": "BLOCK B · THE CLIMB · 2-4-6-8-10 · 14 MIN CAP",
-   "meta": "ONE PASS of 5 rungs: 2-4-6-8-10 reps (GREEN, 30 reps of each station) · if you finish under 14:00, add a rung of 12 · YELLOW: stop after the 8 rung · RPE 8-9",
-   "format": "ascending ladder 2 to 10, 3 stations, for time inside a cap",
-   "workRest": "move straight through each rung; rest only between rungs",
-   "items": [
-    {"name": "KB somersault squat, 35 KB hugged at the chest", "detail": "rise onto the balls of your feet, knees travel forward over the toes, hips stay pushed forward (do not sit back), lower as far as is comfortable and drive up; this one lights the front of the thighs"},
-    {"name": "Tonal single-arm chest press, staggered stance, each side", "detail": "start at 40 lb; opposite foot forward, punch straight out, keep the hips square; the rung count is per side"},
-    {"name": "Tonal overhead triceps extension with the rope", "detail": "wildcard; start at 30 lb; face away from the Tonal, elbows by your ears, straighten the arms overhead, slow on the way back"}
-   ],
-   "text": "One rung: 2 somersault squats, 2 presses each side, 2 extensions, then 4 of each, up to 10. Write down your finish time."
+   "text": "Count your laps and the extra stations. Rounds 3 and 4: hold 8.5, or go 9.0 if it feels right. Rest 1:00 then midline."
   },
   {
    "id": "core",
    "kind": "finisher",
-   "title": "MIDLINE · 8 MIN · ANTI-ROTATION, REACH, HOLLOW",
+   "title": "MIDLINE · 7 MIN · ANTI-ROTATION, ANTI-EXTENSION",
    "meta": "3 ROUNDS · rest 20 s between rounds",
    "items": [
-    {"name": "Tonal half-kneeling cable lift x10/side", "detail": "handle low by the down knee, pull it up and across to the opposite high corner; hips and ribs stay still, the arms do the moving"},
-    {"name": "Walkout to full reach x8", "detail": "from standing, walk the hands out as far past the shoulders as you can hold, pause one count, walk back and stand"},
-    {"name": "Hollow rock x15", "detail": "low back pressed down, arms by the ears, rock like a banana; bend the knees if the back lifts"}
+    {
+     "name": "Tonal tall-kneeling Pallof press x10/side",
+     "detail": "side-on to the Tonal, press the handle straight out from the chest, hold 2 counts, do not let it pull you around"
+    },
+    {
+     "name": "Tonal resisted leg lowering x8",
+     "detail": "on your back, handles held at the hips, legs straight up; lower both legs slowly toward the floor only as far as the low back stays pinned, then lift"
+    },
+    {
+     "name": "Bear hold shoulder taps x10/side",
+     "detail": "hands under shoulders, knees hovering one inch off the floor, tap the opposite shoulder without the hips rocking"
+    }
    ],
    "text": "Slow and strict."
   },
@@ -70,16 +132,25 @@
    "title": "COOLDOWN · 4 MIN",
    "meta": "ONE PASS",
    "items": [
-    {"name": "Walk 2:00 @ 3.0, 0% incline", "detail": "nose breathing"},
-    {"name": "Couch stretch 0:30/side", "detail": "back knee against the wall or couch, squeeze the glute"},
-    {"name": "Doorway chest stretch 0:30/side", "detail": "forearm on the frame, step through until the chest opens"}
+    {
+     "name": "Walk 2:00 @ 3.0, 0% incline",
+     "detail": "nose breathing"
+    },
+    {
+     "name": "Child's pose with side reach 0:30/side",
+     "detail": "walk both hands to one side to open the lats"
+    },
+    {
+     "name": "Couch stretch 0:30/side",
+     "detail": "back knee against the couch, squeeze the glute"
+    }
    ],
-   "text": "Then food and water. Report the Block A time, the Block B time, the chest fly and press weights you used, and RPE."
+   "text": "Then food and water. Report the Block B time, gauntlet laps, run speed held, the chest press weight, and RPE."
   }
  ],
  "timer": {
-  "emomUnit": "minute cap for Block A (Block B cap is 14:00)",
-  "emomGreen": "20",
-  "emomYellow": "16"
+  "emomUnit": "minute cap for the gauntlet AMRAP (Block B cap is 14:00)",
+  "emomGreen": "22",
+  "emomYellow": "18"
  }
 }

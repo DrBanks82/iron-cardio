@@ -1,127 +1,104 @@
 {
- "date": "2026-12-14",
- "weekday": "Monday",
- "title": "THE MAKE-UP CLIMB + PULL & PORTAGE GAUNTLET · 60:00",
- "vibe": "GREEN · 60 MIN · HARD, YESTERDAY'S BLOCK B FIRST, THEN PULL + CARRY LAPS WITH FAST RUN LEGS",
- "why": "You skipped yesterday's Block B, so it opens today exactly as written while the legs and chest are fresh. Then the session flips to what this week has missed most: pulling and loaded carries. The gauntlet stations come from the muscle-building manual's back day (cross-body row, dead rotational clean, kneeling upright row) and a strongman list of kettlebell carries (suitcase-and-waiter's carry, goblet carioca). No heavy hinge today because Saturday was the deadlift day; the short fast run legs supply the heart-rate spikes you asked for.",
- "estMin": 60,
+ "date": "2026-12-17",
+ "weekday": "Thursday",
+ "title": "THE POSTERIOR PUMP · EVERY 3:00 x 8 · 45:00",
+ "vibe": "GREEN · 45 MIN · HARD, HIPS + HAMSTRINGS + SHOULDERS ON THE CLOCK, A SPRINT CLOSES EVERY ROUND",
+ "why": "You rested yesterday and slept seven hours, so today goes hard. The back of the legs have not been loaded since last Saturday's deadlifts, which makes hips and hamstrings the biggest gap; the shoulders ride along. This is bodybuilding work (single-leg Romanian deadlifts, hip thrusts, Arnold presses) from a muscle-building dumbbell guide and the single-kettlebell manual's glute bridge press, run on a 3-minute clock so it stays a conditioning day. Each round ends with a 30-second sprint. No ladder and no gauntlet today, because the last two cards were both.",
+ "estMin": 45,
  "blocks": [
   {
    "id": "warmup",
    "kind": "warmup",
-   "title": "WARM-UP · 8 MIN · SHOULDERS, SPINE, HAMSTRINGS, HIPS",
-   "meta": "ONE PASS · Moves Method Day A (pull day)",
+   "title": "WARM-UP · 7 MIN · HIPS, HAMSTRINGS, SHOULDERS",
+   "meta": "ONE PASS · Moves Method Day A (hinge + press day)",
    "items": [
     {
-     "name": "Treadmill walk 2:00 @ 3.5, ramp to 3% incline",
-     "detail": "easy, let the shoulders swing"
+     "name": "Treadmill walk 1:30 @ 3.5, 3% incline",
+     "detail": "easy, swing the arms"
     },
     {
-     "name": "Squat overhead reach-out x8",
-     "detail": "sit in a deep squat, reach both arms long overhead and forward, breathe, stand"
+     "name": "Single-leg good morning x6/side, no weight",
+     "detail": "hands behind the head, soft standing knee, hinge until the back leg and chest are level"
+    },
+    {
+     "name": "Horse-stance squat x8",
+     "detail": "wide stance, toes out, sit straight down between the heels, chest tall"
+    },
+    {
+     "name": "90-90 hip switches x6/side",
+     "detail": "sit with both knees bent at 90, swing the knees side to side without hands if you can"
     },
     {
      "name": "Shoulder dislocates with a band or towel x10",
-     "detail": "wide grip, arms straight, over the head and behind, then back"
+     "detail": "wide grip, arms straight, over and back"
     },
     {
-     "name": "Thoracic rotations from all fours x8/side",
-     "detail": "hand behind the head, elbow to the opposite wrist, then open to the ceiling"
+     "name": "Wrist rocks on all fours x10",
+     "detail": "fingers forward, then fingers back, rock gently"
     },
     {
-     "name": "Light Jefferson curl x6, 35 KB",
-     "detail": "stand on the Tonal bench or a step, roll down one vertebra at a time, slow up"
-    },
-    {
-     "name": "Hamstring walkouts x5",
-     "detail": "fold forward, walk the hands out to a plank, walk the feet in to the hands with straight legs"
-    },
-    {
-     "name": "Active pigeon 0:30/side",
-     "detail": "front shin across, lift the back knee a little and press the front hip down"
-    },
-    {
-     "name": "Ramp: somersault squat x5 + cross-body row x5/side, light",
+     "name": "Ramp: hip thrust x8 bodyweight + Arnold press x5/side with the 35",
      "detail": "groove both before the clock"
     }
    ],
-   "text": "Set up before the clock: 35 KB, 2x45 KBs, 52 DB, 60 KB on the floor; Tonal handles on at chest height, rope on the second arm for triceps; treadmill at 8.5 mph, 0% incline, belt off."
-  },
-  {
-   "id": "carryover",
-   "kind": "main",
-   "title": "BLOCK B (CARRIED OVER) · THE CLIMB · 2-4-6-8-10 · 14 MIN CAP",
-   "meta": "ONE PASS of 5 rungs: 2-4-6-8-10 reps (GREEN, 30 reps of each station) · finish under 14:00, add a rung of 12 · YELLOW: stop after the 8 rung · RPE 8-9",
-   "format": "ascending ladder 2 to 10, 3 stations, for time inside a cap",
-   "workRest": "move straight through each rung; rest only between rungs",
-   "items": [
-    {
-     "name": "KB somersault squat, 35 KB hugged at the chest",
-     "detail": "rise onto the balls of your feet, knees travel forward over the toes, hips stay pushed forward (do not sit back), lower as far as is comfortable and drive up"
-    },
-    {
-     "name": "Tonal single-arm chest press, staggered stance, each side",
-     "detail": "start at 40 lb; opposite foot forward, punch straight out, hips square; the rung count is per side"
-    },
-    {
-     "name": "Tonal overhead triceps extension with the rope",
-     "detail": "start at 30 lb; face away from the Tonal, elbows by your ears, straighten overhead, slow on the way back"
-    }
-   ],
-   "text": "Exactly yesterday's Block B. One rung: 2 somersault squats, 2 presses each side, 2 extensions, then 4 of each, up to 10. Write down your finish time. Rest 2:00, then the gauntlet."
+   "text": "Set up before the clock: 52 DB and 45 KB by the Tonal bench, 35 KB beside them. Treadmill set to 9.0 mph, 2% incline, belt off. Bench long side against a wall so it cannot slide during hip thrusts."
   },
   {
    "id": "main",
    "kind": "main",
-   "title": "THE PULL & PORTAGE GAUNTLET · 22 MIN AMRAP LAPS",
-   "meta": "AMRAP 22:00 · GREEN target 4 LAPS · YELLOW 3 LAPS · one lap = 5 stations + 1 run leg · RPE 8-9",
-   "format": "gauntlet AMRAP, 5 bell stations exited by a fast run leg every lap",
-   "workRest": "no planned rest; walk the transitions only",
+   "title": "THE POSTERIOR PUMP · EVERY 3:00 FOR 8 ROUNDS (24 MIN)",
+   "meta": "8 ROUNDS (GREEN) · 6 ROUNDS (YELLOW) · odd rounds = A, even rounds = B · each round: 3 bell stations, then a 0:30 sprint, rest what is left of the 3:00 · RPE 8-9",
+   "format": "every 3:00 x 8 density (E3MOM), alternating A/B tri-sets, each closed by a 0:30 sprint",
+   "workRest": "start a new round every 3:00; work about 2:20, rest the remainder",
    "items": [
     {
-     "name": "Single-arm cross-body row, 52 DB x8/side",
-     "detail": "staggered stance, free hand on the Tonal bench; pull the bell up and across toward the opposite hip, pause, lower slow"
+     "name": "A1 · Single-leg dumbbell Romanian deadlift, 52 DB x6/side",
+     "detail": "bell in the hand opposite the standing leg; soft knee, push the hips back, back leg rises in line with the spine, 3 seconds down"
     },
     {
-     "name": "Dead rotational clean, 35 KB x5/side",
-     "detail": "bell on the floor beside the foot, turn the hips and snap it from a dead stop into the rack on the same side; reset on the floor every rep"
+     "name": "A2 · Dumbbell hip thrust, 52 DB x12",
+     "detail": "shoulder blades on the edge of the Tonal bench, bell across the hips; drive up until the hips lock, squeeze 1 second, chin tucked"
     },
     {
-     "name": "KB standing rotation high-to-low, 45 KB x8/side",
-     "detail": "both hands on the horns, start with the bell high beside one ear, chop it diagonally down past the opposite hip as the back foot pivots, then drive it back up; the hips turn, the arms just hold on"
+     "name": "A3 · Single-arm kettlebell Arnold press, 35 KB x6/side",
+     "detail": "start with the bell racked palm toward you, rotate the palm out as you press overhead, reverse on the way down"
     },
     {
-     "name": "Kneeling single-arm upright row, 45 KB x8/side",
-     "detail": "tall kneel, bell hangs in front, pull the elbow high and wide to chin height, lower slow"
+     "name": "B1 · Glute bridge single-arm press, 45 KB x8/side",
+     "detail": "lie on the floor, feet flat, hips up and held; press the bell straight up from the chest without the hips dropping"
     },
     {
-     "name": "Goblet carioca, 45 KB, 10 steps left + 10 steps right",
-     "detail": "bell at the chest, cross the back foot behind then in front, hips turning under a still chest; this is the wildcard"
+     "name": "B2 · Bear pose pull-through, 35 KB x6/side (wildcard)",
+     "detail": "knees one inch off the floor, bell beside one hand; reach under with the other hand and drag it through to the far side, hips stay level"
     },
     {
-     "name": "RUN LEG · 0.15 mi @ 8.5 mph, 0% incline",
-     "detail": "hands off the rails, quick short steps (about 170 per minute); hop off and start the next lap"
+     "name": "B3 · Double kettlebell thruster, 2x45 x8",
+     "detail": "front squat to below parallel, drive up and press overhead in one motion; lower to the rack on the way down"
+    },
+    {
+     "name": "SPRINT · 0:30 @ 9.0 mph, 2% incline, every round",
+     "detail": "belt on, step on, quick short steps (about 170 per minute), hands off the rails; rounds 7 and 8 go 9.5 if it feels right"
     }
    ],
-   "text": "Count your laps and the extra stations. Rounds 3 and 4: hold 8.5, or go 9.0 if it feels right. Rest 1:00 then midline."
+   "text": "Round 1 A, round 2 B, and so on through round 8. If a round runs past 3:00, cut the thrusters or hip thrusts by 2 reps rather than skipping the sprint. Write down the sprint speed you held and the round where it got ugly. Rest 1:00, then midline."
   },
   {
    "id": "core",
    "kind": "finisher",
-   "title": "MIDLINE · 7 MIN · ANTI-ROTATION, ANTI-EXTENSION",
-   "meta": "3 ROUNDS · rest 20 s between rounds",
+   "title": "MIDLINE · 7 MIN · ANTI-ROTATION, ANTI-EXTENSION, LATERAL",
+   "meta": "3 ROUNDS · rest 15 s between rounds",
    "items": [
     {
-     "name": "Tonal tall-kneeling Pallof press x10/side",
-     "detail": "side-on to the Tonal, press the handle straight out from the chest, hold 2 counts, do not let it pull you around"
+     "name": "Kettlebell dead bug press-out, 35 KB x8/side",
+     "detail": "on your back, bell held straight up over the chest with both hands; lower the opposite arm and leg slowly while the low back stays pinned"
     },
     {
-     "name": "Tonal resisted leg lowering x8",
-     "detail": "on your back, handles held at the hips, legs straight up; lower both legs slowly toward the floor only as far as the low back stays pinned, then lift"
+     "name": "Suitcase march, 52 DB, 20 steps/side",
+     "detail": "bell in one hand, march slowly with high knees; do not lean toward or away from the bell"
     },
     {
-     "name": "Bear hold shoulder taps x10/side",
-     "detail": "hands under shoulders, knees hovering one inch off the floor, tap the opposite shoulder without the hips rocking"
+     "name": "Tonal split-stance cable chop x8/side",
+     "detail": "start at 25 lb; split stance side-on to the Tonal, pull the handle from high on the far side down across the body to the opposite hip, hips stay square"
     }
    ],
    "text": "Slow and strict."
@@ -129,28 +106,28 @@
   {
    "id": "cooldown",
    "kind": "cooldown",
-   "title": "COOLDOWN · 4 MIN",
+   "title": "COOLDOWN · 3 MIN",
    "meta": "ONE PASS",
    "items": [
     {
-     "name": "Walk 2:00 @ 3.0, 0% incline",
+     "name": "Walk 1:30 @ 3.0, 0% incline",
      "detail": "nose breathing"
     },
     {
-     "name": "Child's pose with side reach 0:30/side",
-     "detail": "walk both hands to one side to open the lats"
+     "name": "Seated hamstring fold 0:30",
+     "detail": "legs long, reach for the toes, breathe into the back"
     },
     {
-     "name": "Couch stretch 0:30/side",
-     "detail": "back knee against the couch, squeeze the glute"
+     "name": "Doorway chest and shoulder stretch 0:30/side",
+     "detail": "forearm on the frame, turn away gently"
     }
    ],
-   "text": "Then food and water. Report the Block B time, gauntlet laps, run speed held, the chest press weight, and RPE."
+   "text": "Then food and water. Report rounds finished of 8, sprint speed held, the round where it got ugly, and RPE. And if you have them: the 12-14 gauntlet laps, and what you did 12-15."
   }
  ],
  "timer": {
-  "emomUnit": "minute cap for the gauntlet AMRAP (Block B cap is 14:00)",
-  "emomGreen": "22",
-  "emomYellow": "18"
+  "emomUnit": "3-minute rounds (every 3:00)",
+  "emomGreen": "8",
+  "emomYellow": "6"
  }
 }

@@ -1,132 +1,140 @@
 {
- "date": "2026-12-17",
- "weekday": "Thursday",
- "title": "THE POSTERIOR PUMP · EVERY 3:00 x 8 · 45:00",
- "vibe": "GREEN · 45 MIN · HARD, HIPS + HAMSTRINGS + SHOULDERS ON THE CLOCK, A SPRINT CLOSES EVERY ROUND",
- "why": "You rested yesterday and slept seven hours, so today goes hard. The back of the legs have not been loaded since last Saturday's deadlifts, which makes hips and hamstrings the biggest gap; the shoulders ride along. This is bodybuilding work (single-leg Romanian deadlifts, hip thrusts, Arnold presses) from a muscle-building dumbbell guide and the single-kettlebell manual's glute bridge press, run on a 3-minute clock so it stays a conditioning day. Each round ends with a 30-second sprint. No ladder and no gauntlet today, because the last two cards were both.",
- "estMin": 45,
+ "date": "2026-12-20",
+ "weekday": "Sunday",
+ "title": "THE RACE SIM · 8 RUNS, 8 STATIONS · FOR TIME · 36:00 CAP",
+ "vibe": "GREEN · 60 MIN · HARD, A HYROX STYLE RACE: RUN, STATION, RUN, NO HIDING",
+ "why": "Eight hours of sleep, nothing sore, and you asked for a real fight, so today is a race. Hybrid race coaches build their athletes around one skill: running fast on legs that just did work. This copies that race order (ski, sled pull, burpee broad jumps, row, farmer carry, lunges, wall balls) with your bells and the Tonal, and puts a hard quarter mile in front of every station. Two miles of running total, at the speed you actually run. Hips and shoulders were last loaded three days ago, so everything is fresh. It is one pass, scored by your finish time.",
+ "estMin": 60,
  "blocks": [
   {
    "id": "warmup",
    "kind": "warmup",
-   "title": "WARM-UP · 7 MIN · HIPS, HAMSTRINGS, SHOULDERS",
-   "meta": "ONE PASS · Moves Method Day A (hinge + press day)",
+   "title": "WARM-UP · 9 MIN · ANKLES, KNEES, HIPS, SHOULDERS",
+   "meta": "ONE PASS · Moves Method Day B (leg and run day)",
    "items": [
     {
-     "name": "Treadmill walk 1:30 @ 3.5, 3% incline",
-     "detail": "easy, swing the arms"
+     "name": "Treadmill 2:00 build: 1:00 @ 5.5, 1:00 @ 6.5, 0% incline",
+     "detail": "easy, loose arms"
     },
     {
-     "name": "Single-leg good morning x6/side, no weight",
-     "detail": "hands behind the head, soft standing knee, hinge until the back leg and chest are level"
+     "name": "Shoulder protocol x20",
+     "detail": "arms straight out, small circles forward 10, back 10, then 10 thumbs-up raises"
     },
     {
-     "name": "Horse-stance squat x8",
-     "detail": "wide stance, toes out, sit straight down between the heels, chest tall"
+     "name": "Toe squats 0:45",
+     "detail": "kneel, tuck the toes under, sit back on the heels, breathe"
     },
     {
-     "name": "90-90 hip switches x6/side",
-     "detail": "sit with both knees bent at 90, swing the knees side to side without hands if you can"
+     "name": "Ankle rolls in a deep squat x8/side",
+     "detail": "sit low, shift your weight over one ankle, knee pushes past the toes"
     },
     {
-     "name": "Shoulder dislocates with a band or towel x10",
-     "detail": "wide grip, arms straight, over and back"
+     "name": "Single-leg balance with knee drive x8/side",
+     "detail": "stand on one leg, drive the other knee to the chest, hold one second"
     },
     {
-     "name": "Wrist rocks on all fours x10",
-     "detail": "fingers forward, then fingers back, rock gently"
+     "name": "Side step-ups on the Tonal bench x6/side",
+     "detail": "step up sideways, stand tall, step down slow"
     },
     {
-     "name": "Ramp: hip thrust x8 bodyweight + Arnold press x5/side with the 35",
-     "detail": "groove both before the clock"
+     "name": "Ramp: 3 burpee broad jumps + 0:20 @ 8.0 mph",
+     "detail": "see the speed and the jump before the clock starts"
     }
    ],
-   "text": "Set up before the clock: 52 DB and 45 KB by the Tonal bench, 35 KB beside them. Treadmill set to 9.0 mph, 2% incline, belt off. Bench long side against a wall so it cannot slide during hip thrusts."
+   "text": "Set up before the clock: Tonal with handles, 45 KB, 35 KB, 60 KB and the 52 DB in a line. Clear about 8 feet of floor for the broad jumps. Treadmill at 8.0 mph, 1% incline, belt off between runs. Start a running clock."
   },
   {
    "id": "main",
    "kind": "main",
-   "title": "THE POSTERIOR PUMP · EVERY 3:00 FOR 8 ROUNDS (24 MIN)",
-   "meta": "8 ROUNDS (GREEN) · 6 ROUNDS (YELLOW) · odd rounds = A, even rounds = B · each round: 3 bell stations, then a 0:30 sprint, rest what is left of the 3:00 · RPE 8-9",
-   "format": "every 3:00 x 8 density (E3MOM), alternating A/B tri-sets, each closed by a 0:30 sprint",
-   "workRest": "start a new round every 3:00; work about 2:20, rest the remainder",
+   "title": "THE RACE SIM · RUN + STATION x 8 · FOR TIME",
+   "meta": "ONE PASS · 8 RUNS + 8 STATIONS (GREEN) · 6 RUNS + STATIONS 1-6 (YELLOW) · 36:00 CAP · each run 0.25 mi · RPE 8-9",
+   "format": "for time, Hyrox race simulation: 0.25 mi run before every station, 8 rounds, one pass",
+   "workRest": "no planned rest; walk transitions only",
    "items": [
     {
-     "name": "A1 · Single-leg dumbbell Romanian deadlift, 52 DB x6/side",
-     "detail": "bell in the hand opposite the standing leg; soft knee, push the hips back, back leg rises in line with the spine, 3 seconds down"
+     "name": "RUN · 0.25 mi @ 8.0 mph, 1% incline, before every station",
+     "detail": "runs 7 and 8 at 8.5 if you are holding; quick short steps (about 170 per minute), hands off the rails; attack the first 20 seconds of each run"
     },
     {
-     "name": "A2 · Dumbbell hip thrust, 52 DB x12",
-     "detail": "shoulder blades on the edge of the Tonal bench, bell across the hips; drive up until the hips lock, squeeze 1 second, chin tucked"
+     "name": "S1 · Tonal ski pull x30 (wildcard)",
+     "detail": "start at 30 lb, rope or both handles from the top; arms straight, hinge and drive both hands down past the hips like a ski machine"
     },
     {
-     "name": "A3 · Single-arm kettlebell Arnold press, 35 KB x6/side",
-     "detail": "start with the bell racked palm toward you, rotate the palm out as you press overhead, reverse on the way down"
+     "name": "S2 · Single-leg offset RDL to bent-over row to knee drive, 45 KB x8/side",
+     "detail": "bell in the hand opposite the standing leg; hinge, row it to the ribs at the bottom, stand, then drive the back knee up to the chest"
     },
     {
-     "name": "B1 · Glute bridge single-arm press, 45 KB x8/side",
-     "detail": "lie on the floor, feet flat, hips up and held; press the bell straight up from the chest without the hips dropping"
+     "name": "S3 · Burpee broad jump x12",
+     "detail": "chest to the floor, jump up and forward as far as you can, land soft; walk back if the floor runs out"
     },
     {
-     "name": "B2 · Bear pose pull-through, 35 KB x6/side (wildcard)",
-     "detail": "knees one inch off the floor, bell beside one hand; reach under with the other hand and drag it through to the far side, hips stay level"
+     "name": "S4 · Tonal floor rower pull x30",
+     "detail": "start at 50 lb; sit on the floor facing the Tonal, arms low, knees bent; push the legs long, then row both handles to the ribs, reverse it, like a rowing machine stroke"
     },
     {
-     "name": "B3 · Double kettlebell thruster, 2x45 x8",
-     "detail": "front squat to below parallel, drive up and press overhead in one motion; lower to the rack on the way down"
+     "name": "S5 · Odd farmer march, 60 KB + 52 DB, 60 steps",
+     "detail": "one heavy in each hand, march in place with high knees; swap hands at 30, no leaning"
     },
     {
-     "name": "SPRINT · 0:30 @ 9.0 mph, 2% incline, every round",
-     "detail": "belt on, step on, quick short steps (about 170 per minute), hands off the rails; rounds 7 and 8 go 9.5 if it feels right"
+     "name": "S6 · Reverse offset lunge to overhead press with knee drive, 35 KB x8/side",
+     "detail": "bell racked on one side; step back into the lunge, press overhead as you stand, finish with the back knee up to the chest"
+    },
+    {
+     "name": "S7 · Bear-hug reverse lunge, 60 KB, 24 total",
+     "detail": "hug the bell to the chest, alternate legs, back knee kisses the floor"
+    },
+    {
+     "name": "S8 · Tonal wall-ball squat to press x30",
+     "detail": "start at 40 lb, both handles at the shoulders; squat below parallel and drive straight up into a press, no pause at the top"
     }
    ],
-   "text": "Round 1 A, round 2 B, and so on through round 8. If a round runs past 3:00, cut the thrusters or hip thrusts by 2 reps rather than skipping the sprint. Write down the sprint speed you held and the round where it got ugly. Rest 1:00, then midline."
+   "text": "Order: run, S1, run, S2, and so on, finishing on S8. The clock stops when the last squat to press is done. If the 36:00 cap hits, write down where you were. Write down your finish time, the run speed you held on runs 7 and 8, and the station that hurt most. Rest 1:00, then midline."
   },
   {
    "id": "core",
    "kind": "finisher",
-   "title": "MIDLINE · 7 MIN · ANTI-ROTATION, ANTI-EXTENSION, LATERAL",
-   "meta": "3 ROUNDS · rest 15 s between rounds",
+   "title": "MIDLINE · 8 MIN · LATERAL, ANTI-EXTENSION, ANTI-ROTATION",
+   "meta": "3 ROUNDS · rest 20 s between rounds",
    "items": [
     {
-     "name": "Kettlebell dead bug press-out, 35 KB x8/side",
-     "detail": "on your back, bell held straight up over the chest with both hands; lower the opposite arm and leg slowly while the low back stays pinned"
+     "name": "Side-lying kettlebell pick-up, 35 KB x6/side",
+     "detail": "on your side up on the forearm, hips lifted and straight; reach the top hand down, pick the bell up from in front of you and set it behind you, hips never drop"
     },
     {
-     "name": "Suitcase march, 52 DB, 20 steps/side",
-     "detail": "bell in one hand, march slowly with high knees; do not lean toward or away from the bell"
+     "name": "Straight-arm sit, 35 KB x5/side",
+     "detail": "on your back, bell pressed straight up in one hand; sit all the way up keeping the arm vertical, no help from the other hand, lower slowly"
     },
     {
-     "name": "Tonal split-stance cable chop x8/side",
-     "detail": "start at 25 lb; split stance side-on to the Tonal, pull the handle from high on the far side down across the body to the opposite hip, hips stay square"
+     "name": "Tonal bird dog with row x6/side",
+     "detail": "start at 20 lb; on all fours, reach the opposite leg back while you row the handle to the ribs, hips stay level"
     }
    ],
-   "text": "Slow and strict."
+   "text": "Slow and strict. This is where the back gets its armor."
   },
   {
    "id": "cooldown",
    "kind": "cooldown",
-   "title": "COOLDOWN · 3 MIN",
+   "title": "COOLDOWN · 4 MIN",
    "meta": "ONE PASS",
    "items": [
     {
-     "name": "Walk 1:30 @ 3.0, 0% incline",
+     "name": "Walk 2:00 @ 3.0, 0% incline",
      "detail": "nose breathing"
     },
     {
-     "name": "Seated hamstring fold 0:30",
-     "detail": "legs long, reach for the toes, breathe into the back"
+     "name": "Couch stretch 0:45/side",
+     "detail": "back knee against the wall or couch, squeeze the glute, chest up"
     },
     {
-     "name": "Doorway chest and shoulder stretch 0:30/side",
-     "detail": "forearm on the frame, turn away gently"
+     "name": "Child's pose 0:30",
+     "detail": "arms long, breathe into the low back"
     }
    ],
-   "text": "Then food and water. Report rounds finished of 8, sprint speed held, the round where it got ugly, and RPE. And if you have them: the 12-14 gauntlet laps, and what you did 12-15."
+   "text": "Then food and water. Report your finish time (or where the cap caught you), the run speed on runs 7 and 8, the Tonal weights, and RPE. Also tell me what you did since the 12-17 Posterior Pump."
   }
  ],
  "timer": {
-  "emomUnit": "3-minute rounds (every 3:00)",
+  "emomUnit": "runs + stations",
   "emomGreen": "8",
   "emomYellow": "6"
  }

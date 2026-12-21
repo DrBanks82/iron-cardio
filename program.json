@@ -1,0 +1,1755 @@
+{
+ "id": "build-12",
+ "title": "TWELVE WEEK BUILD",
+ "phase": 1,
+ "phaseName": "BUILD VOLUME",
+ "totalWeeks": 12,
+ "exercises": {
+  "bb-curl": {
+   "name": "Tonal barbell curl",
+   "kind": "tonal",
+   "start": 40,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Elbows pinned to your ribs, 2 seconds down.",
+   "cap": 200
+  },
+  "bench": {
+   "name": "Tonal barbell bench press",
+   "kind": "tonal",
+   "start": 90,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Shoulder blades squeezed, bar to the lower chest, feet planted.",
+   "cap": 200
+  },
+  "db-floor-press": {
+   "name": "One-arm dumbbell floor press",
+   "kind": "bell",
+   "start": 52,
+   "ladder": [
+    52
+   ],
+   "unit": "DB",
+   "reps": "side",
+   "cue": "Knees bent, upper arm touches the floor, pause, press.",
+   "pair": false
+  },
+  "tri-ext": {
+   "name": "Tonal rope triceps pressdown",
+   "kind": "tonal",
+   "start": 40,
+   "inc": 5,
+   "unit": "rope",
+   "reps": "std",
+   "cue": "Arms set high, elbows still, spread the rope at the bottom.",
+   "cap": 200
+  },
+  "fly": {
+   "name": "Tonal bench chest fly",
+   "kind": "tonal",
+   "start": 15,
+   "inc": 2,
+   "unit": "per arm",
+   "reps": "std",
+   "cue": "Slight elbow bend, wide arc, stop when you feel the chest stretch.",
+   "cap": 100
+  },
+  "kb-curl": {
+   "name": "Two-hand kettlebell curl",
+   "kind": "bell",
+   "start": 35,
+   "ladder": [
+    35,
+    45
+   ],
+   "unit": "KB",
+   "reps": "std",
+   "cue": "Hold the sides of the handle with both hands, no swinging.",
+   "pair": false
+  },
+  "hammer-curl": {
+   "name": "Tonal rope hammer curl",
+   "kind": "tonal",
+   "start": 35,
+   "inc": 5,
+   "unit": "rope",
+   "reps": "std",
+   "cue": "Thumbs up, elbows still.",
+   "cap": 200
+  },
+  "wide-bench": {
+   "name": "Tonal wide-grip bench press",
+   "kind": "tonal",
+   "start": 85,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Hands a palm wider than usual, elbows about 45 degrees out.",
+   "cap": 200
+  },
+  "kb-floor-press": {
+   "name": "Double kettlebell floor press",
+   "kind": "bell",
+   "start": 45,
+   "ladder": [
+    45
+   ],
+   "unit": "KB",
+   "reps": "std",
+   "cue": "Both bells up together, upper arms touch the floor each rep.",
+   "pair": true
+  },
+  "skull": {
+   "name": "Tonal barbell skull crusher",
+   "kind": "tonal",
+   "start": 35,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "On the bench, lower to the forehead, only the elbows move.",
+   "cap": 200
+  },
+  "incline-press": {
+   "name": "Tonal standing incline chest press",
+   "kind": "tonal",
+   "start": 25,
+   "inc": 2,
+   "unit": "per arm",
+   "reps": "std",
+   "cue": "Split stance, press up and forward, ribs down.",
+   "cap": 100
+  },
+  "rev-curl": {
+   "name": "Tonal reverse-grip curl",
+   "kind": "tonal",
+   "start": 30,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Palms down, slow on the way down.",
+   "cap": 200
+  },
+  "rdl": {
+   "name": "Tonal barbell Romanian deadlift",
+   "kind": "tonal",
+   "start": 110,
+   "inc": 10,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Hips back, soft knees, bar close, stop when the hamstrings are tight.",
+   "cap": 200
+  },
+  "front-squat": {
+   "name": "Tonal barbell front squat",
+   "kind": "tonal",
+   "start": 90,
+   "inc": 10,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Elbows high, chest tall, sit between your hips.",
+   "cap": 200
+  },
+  "goblet-lunge": {
+   "name": "Goblet reverse lunge",
+   "kind": "bell",
+   "start": 45,
+   "ladder": [
+    45,
+    60
+   ],
+   "unit": "KB",
+   "reps": "leg",
+   "cue": "Step back, back knee lightly to the floor, drive through the front heel.",
+   "pair": false
+  },
+  "hip-thrust": {
+   "name": "Tonal barbell hip thrust",
+   "kind": "tonal",
+   "start": 110,
+   "inc": 10,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Shoulder blades on the bench, lock the hips out, 1-second squeeze.",
+   "cap": 200
+  },
+  "box-squat": {
+   "name": "Goblet squat to the bench",
+   "kind": "bell",
+   "start": 60,
+   "ladder": [
+    60
+   ],
+   "unit": "KB",
+   "reps": "std",
+   "cue": "3 seconds down, touch the bench, stand. Do not flop.",
+   "pair": false
+  },
+  "calf": {
+   "name": "Double kettlebell calf raise",
+   "kind": "bell",
+   "start": 45,
+   "ladder": [
+    45
+   ],
+   "unit": "KB",
+   "reps": "std",
+   "cue": "All the way up, 1-second hold, all the way down.",
+   "pair": true
+  },
+  "goblet-squat": {
+   "name": "Goblet squat",
+   "kind": "bell",
+   "start": 60,
+   "ladder": [
+    60
+   ],
+   "unit": "KB",
+   "reps": "std",
+   "cue": "Elbows inside the knees at the bottom, 2 seconds down.",
+   "pair": false
+  },
+  "deadlift": {
+   "name": "Tonal barbell deadlift",
+   "kind": "tonal",
+   "start": 130,
+   "inc": 10,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Brace first, push the floor away, bar stays close.",
+   "cap": 200
+  },
+  "split-squat": {
+   "name": "Goblet split squat",
+   "kind": "bell",
+   "start": 35,
+   "ladder": [
+    35,
+    45,
+    60
+   ],
+   "unit": "KB",
+   "reps": "leg",
+   "cue": "Feet stay put, straight down, straight up.",
+   "pair": false
+  },
+  "pullthrough": {
+   "name": "Tonal rope pullthrough",
+   "kind": "tonal",
+   "start": 60,
+   "inc": 10,
+   "unit": "rope",
+   "reps": "std",
+   "cue": "Arms set low, face away, hinge back, snap the hips forward.",
+   "cap": 200
+  },
+  "lat-lunge": {
+   "name": "Goblet lateral lunge",
+   "kind": "bell",
+   "start": 35,
+   "ladder": [
+    35,
+    45
+   ],
+   "unit": "KB",
+   "reps": "leg",
+   "cue": "Sit into one hip, other leg straight, push back to the middle.",
+   "pair": false
+  },
+  "sl-bridge": {
+   "name": "Single-leg glute bridge",
+   "kind": "bell",
+   "start": 35,
+   "ladder": [
+    35,
+    45,
+    60
+   ],
+   "unit": "KB",
+   "reps": "leg",
+   "cue": "Bell on the working hip, drive through the heel, hips level.",
+   "pair": false
+  },
+  "straight-pd": {
+   "name": "Tonal straight-arm pulldown",
+   "kind": "tonal",
+   "start": 40,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Long arms, pull the bar to your thighs with your back.",
+   "cap": 200
+  },
+  "lat-pd": {
+   "name": "Tonal seated lat pulldown",
+   "kind": "tonal",
+   "start": 90,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Chest up, elbows to your back pockets, no leaning back.",
+   "cap": 200
+  },
+  "lat-raise": {
+   "name": "Tonal lateral raise",
+   "kind": "tonal",
+   "start": 8,
+   "inc": 1,
+   "unit": "per arm",
+   "reps": "std",
+   "cue": "Lead with the elbows, stop at shoulder height.",
+   "cap": 100
+  },
+  "kb-press": {
+   "name": "One-arm kettlebell press",
+   "kind": "bell",
+   "start": 35,
+   "ladder": [
+    35,
+    45
+   ],
+   "unit": "KB",
+   "reps": "side",
+   "cue": "Squeeze the glutes, press straight up, slow back to the shoulder.",
+   "pair": false
+  },
+  "db-row": {
+   "name": "One-arm dumbbell row",
+   "kind": "bell",
+   "start": 52,
+   "ladder": [
+    52
+   ],
+   "unit": "DB",
+   "reps": "side",
+   "cue": "Hand on the bench, elbow to the hip, 1-second squeeze.",
+   "pair": false
+  },
+  "face-pull": {
+   "name": "Tonal rope face pull",
+   "kind": "tonal",
+   "start": 35,
+   "inc": 5,
+   "unit": "rope",
+   "reps": "std",
+   "cue": "Pull to eye level, thumbs behind you, squeeze.",
+   "cap": 200
+  },
+  "rev-fly": {
+   "name": "Tonal reverse fly",
+   "kind": "tonal",
+   "start": 10,
+   "inc": 1,
+   "unit": "per arm",
+   "reps": "std",
+   "cue": "Soft elbows, open wide, squeeze the shoulder blades.",
+   "cap": 100
+  },
+  "bb-row": {
+   "name": "Tonal barbell bent-over row",
+   "kind": "tonal",
+   "start": 85,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Flat back, bar to the belly button, no jerking.",
+   "cap": 200
+  },
+  "front-raise": {
+   "name": "Tonal barbell front raise",
+   "kind": "tonal",
+   "start": 20,
+   "inc": 2,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Straight arms, stop at shoulder height, slow down.",
+   "cap": 200
+  },
+  "ohp": {
+   "name": "Tonal seated barbell overhead press",
+   "kind": "tonal",
+   "start": 50,
+   "inc": 5,
+   "unit": "bar",
+   "reps": "std",
+   "cue": "Ribs down, press up and slightly back.",
+   "cap": 200
+  },
+  "gorilla": {
+   "name": "Gorilla row",
+   "kind": "bell",
+   "start": 45,
+   "ladder": [
+    45,
+    60
+   ],
+   "unit": "KB",
+   "reps": "side",
+   "cue": "Both bells on the floor, hinge, row one while pushing into the other.",
+   "pair": false
+  },
+  "y-pull": {
+   "name": "Tonal Y pull",
+   "kind": "tonal",
+   "start": 10,
+   "inc": 1,
+   "unit": "per arm",
+   "reps": "std",
+   "cue": "Arms long, pull up and out into a Y.",
+   "cap": 100
+  }
+ },
+ "workouts": [
+  {
+   "id": "p1w1d1",
+   "week": 1,
+   "day": 1,
+   "title": "Chest + Arms",
+   "bonus": false,
+   "date": "2026-12-21",
+   "focus": "Find your weights. Finish every set with about 3 good reps left.",
+   "left": "about 3",
+   "estMin": 47,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Upper-back rotations on all fours x6 per side",
+    "Shoulder-blade push-ups x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "bb-curl",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "bench",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-floor-press",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "tri-ext",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "fly",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "kb-curl",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal standing anti-rotation press",
+     "dose": "12 per side, start at 20 lb",
+     "cue": "Side-on to the Tonal, press the handle straight out, do not let it turn you."
+    },
+    {
+     "name": "Suitcase march",
+     "dose": "40 steps per side, 60 lb kettlebell",
+     "cue": "March in place, stay perfectly upright."
+    }
+   ],
+   "cool": "Doorway chest stretch 45 seconds per side, triceps stretch 30 seconds per side."
+  },
+  {
+   "id": "p1w1d2",
+   "week": 1,
+   "day": 2,
+   "title": "Lower Body",
+   "bonus": false,
+   "date": "2026-12-22",
+   "focus": "Find your weights. Finish every set with about 3 good reps left.",
+   "left": "about 3",
+   "estMin": 46,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Deep-squat ankle rocks x8 per side",
+    "90-90 hip switches x6 per side",
+    "Bodyweight good mornings x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "rdl",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "front-squat",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "goblet-lunge",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "hip-thrust",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "box-squat",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "calf",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    },
+    {
+     "name": "Dead bug",
+     "dose": "10 per side",
+     "cue": "Low back stays pinned to the floor."
+    }
+   ],
+   "cool": "Couch stretch 45 seconds per side, seated hamstring fold 1 minute."
+  },
+  {
+   "id": "p1w1d3",
+   "week": 1,
+   "day": 3,
+   "title": "Shoulders + Back",
+   "bonus": false,
+   "date": "2026-12-24",
+   "focus": "Find your weights. Finish every set with about 3 good reps left.",
+   "left": "about 3",
+   "estMin": 49,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Child's pose to cobra x6",
+    "Wall or floor slides x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "straight-pd",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "lat-pd",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "lat-raise",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "kb-press",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-row",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "face-pull",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal bird dog with row",
+     "dose": "8 per side, start at 20 lb",
+     "cue": "Opposite leg long, row, hips level."
+    },
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    }
+   ],
+   "cool": "Lat stretch holding the Tonal arm or a doorway 45 seconds per side, child's pose 1 minute."
+  },
+  {
+   "id": "p1w1d4",
+   "week": 1,
+   "day": 4,
+   "title": "Chest + Arms B",
+   "bonus": true,
+   "date": "2026-12-25",
+   "focus": "Find your weights. Finish every set with about 3 good reps left.",
+   "left": "about 3",
+   "estMin": 46,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Upper-back rotations on all fours x6 per side",
+    "Shoulder-blade push-ups x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "hammer-curl",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "wide-bench",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "kb-floor-press",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "skull",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "incline-press",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "rev-curl",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal half-kneeling chop",
+     "dose": "10 per side, start at 25 lb",
+     "cue": "High to low across the body, hips still."
+    },
+    {
+     "name": "Dead bug",
+     "dose": "10 per side",
+     "cue": "Low back stays pinned to the floor."
+    }
+   ],
+   "cool": "Doorway chest stretch 45 seconds per side, triceps stretch 30 seconds per side."
+  },
+  {
+   "id": "p1w2d1",
+   "week": 2,
+   "day": 1,
+   "title": "Lower Body",
+   "bonus": false,
+   "date": "2026-12-28",
+   "focus": "Same reps, cleaner and a little heavier where you earned it.",
+   "left": "about 2",
+   "estMin": 46,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Deep-squat ankle rocks x8 per side",
+    "90-90 hip switches x6 per side",
+    "Bodyweight good mornings x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "rdl",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "front-squat",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "goblet-lunge",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "hip-thrust",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "box-squat",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "calf",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    },
+    {
+     "name": "Dead bug",
+     "dose": "10 per side",
+     "cue": "Low back stays pinned to the floor."
+    }
+   ],
+   "cool": "Couch stretch 45 seconds per side, seated hamstring fold 1 minute."
+  },
+  {
+   "id": "p1w2d2",
+   "week": 2,
+   "day": 2,
+   "title": "Shoulders + Back",
+   "bonus": false,
+   "date": "2026-12-29",
+   "focus": "Same reps, cleaner and a little heavier where you earned it.",
+   "left": "about 2",
+   "estMin": 49,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Child's pose to cobra x6",
+    "Wall or floor slides x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "straight-pd",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "lat-pd",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "lat-raise",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "kb-press",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-row",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "face-pull",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal bird dog with row",
+     "dose": "8 per side, start at 20 lb",
+     "cue": "Opposite leg long, row, hips level."
+    },
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    }
+   ],
+   "cool": "Lat stretch holding the Tonal arm or a doorway 45 seconds per side, child's pose 1 minute."
+  },
+  {
+   "id": "p1w2d3",
+   "week": 2,
+   "day": 3,
+   "title": "Chest + Arms",
+   "bonus": false,
+   "date": "2026-12-31",
+   "focus": "Same reps, cleaner and a little heavier where you earned it.",
+   "left": "about 2",
+   "estMin": 47,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Upper-back rotations on all fours x6 per side",
+    "Shoulder-blade push-ups x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "bb-curl",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "bench",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-floor-press",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "tri-ext",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "fly",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "kb-curl",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal standing anti-rotation press",
+     "dose": "12 per side, start at 20 lb",
+     "cue": "Side-on to the Tonal, press the handle straight out, do not let it turn you."
+    },
+    {
+     "name": "Suitcase march",
+     "dose": "40 steps per side, 60 lb kettlebell",
+     "cue": "March in place, stay perfectly upright."
+    }
+   ],
+   "cool": "Doorway chest stretch 45 seconds per side, triceps stretch 30 seconds per side."
+  },
+  {
+   "id": "p1w2d4",
+   "week": 2,
+   "day": 4,
+   "title": "Lower Body B",
+   "bonus": true,
+   "date": "2027-01-01",
+   "focus": "Same reps, cleaner and a little heavier where you earned it.",
+   "left": "about 2",
+   "estMin": 48,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Deep-squat ankle rocks x8 per side",
+    "90-90 hip switches x6 per side",
+    "Bodyweight good mornings x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 3,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "goblet-squat",
+       "lo": 15,
+       "hi": 20
+      },
+      {
+       "id": "deadlift",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "split-squat",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "pullthrough",
+       "lo": 15,
+       "hi": 20
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "lat-lunge",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "sl-bridge",
+       "lo": 10,
+       "hi": 12
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Suitcase march",
+     "dose": "40 steps per side, 60 lb kettlebell",
+     "cue": "March in place, stay perfectly upright."
+    },
+    {
+     "name": "Lying leg lowering",
+     "dose": "10 slow reps",
+     "cue": "Stop before the low back lifts."
+    }
+   ],
+   "cool": "Couch stretch 45 seconds per side, seated hamstring fold 1 minute."
+  },
+  {
+   "id": "p1w3d1",
+   "week": 3,
+   "day": 1,
+   "title": "Shoulders + Back",
+   "bonus": false,
+   "date": "2027-01-04",
+   "focus": "Fewer reps, more weight, one extra round of the big lifts.",
+   "left": "about 2",
+   "estMin": 48,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Child's pose to cobra x6",
+    "Wall or floor slides x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "straight-pd",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "lat-pd",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "lat-raise",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "kb-press",
+       "lo": 10,
+       "hi": 12
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-row",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "face-pull",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal bird dog with row",
+     "dose": "8 per side, start at 20 lb",
+     "cue": "Opposite leg long, row, hips level."
+    },
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    }
+   ],
+   "cool": "Lat stretch holding the Tonal arm or a doorway 45 seconds per side, child's pose 1 minute."
+  },
+  {
+   "id": "p1w3d2",
+   "week": 3,
+   "day": 2,
+   "title": "Chest + Arms",
+   "bonus": false,
+   "date": "2027-01-05",
+   "focus": "Fewer reps, more weight, one extra round of the big lifts.",
+   "left": "about 2",
+   "estMin": 46,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Upper-back rotations on all fours x6 per side",
+    "Shoulder-blade push-ups x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "bb-curl",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "bench",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-floor-press",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "tri-ext",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "fly",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "kb-curl",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal standing anti-rotation press",
+     "dose": "12 per side, start at 20 lb",
+     "cue": "Side-on to the Tonal, press the handle straight out, do not let it turn you."
+    },
+    {
+     "name": "Suitcase march",
+     "dose": "40 steps per side, 60 lb kettlebell",
+     "cue": "March in place, stay perfectly upright."
+    }
+   ],
+   "cool": "Doorway chest stretch 45 seconds per side, triceps stretch 30 seconds per side."
+  },
+  {
+   "id": "p1w3d3",
+   "week": 3,
+   "day": 3,
+   "title": "Lower Body",
+   "bonus": false,
+   "date": "2027-01-07",
+   "focus": "Fewer reps, more weight, one extra round of the big lifts.",
+   "left": "about 2",
+   "estMin": 46,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Deep-squat ankle rocks x8 per side",
+    "90-90 hip switches x6 per side",
+    "Bodyweight good mornings x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "rdl",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "front-squat",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "goblet-lunge",
+       "lo": 8,
+       "hi": 10
+      },
+      {
+       "id": "hip-thrust",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "box-squat",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "calf",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    },
+    {
+     "name": "Dead bug",
+     "dose": "10 per side",
+     "cue": "Low back stays pinned to the floor."
+    }
+   ],
+   "cool": "Couch stretch 45 seconds per side, seated hamstring fold 1 minute."
+  },
+  {
+   "id": "p1w3d4",
+   "week": 3,
+   "day": 4,
+   "title": "Shoulders + Back B",
+   "bonus": true,
+   "date": "2027-01-08",
+   "focus": "Fewer reps, more weight, one extra round of the big lifts.",
+   "left": "about 2",
+   "estMin": 46,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Child's pose to cobra x6",
+    "Wall or floor slides x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "rev-fly",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "bb-row",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "front-raise",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "ohp",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "gorilla",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "y-pull",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal half-kneeling lift",
+     "dose": "10 per side, start at 20 lb",
+     "cue": "Low to high across the body, hips still."
+    },
+    {
+     "name": "Plank with reach",
+     "dose": "8 per side",
+     "cue": "Reach long, hips do not rock."
+    }
+   ],
+   "cool": "Lat stretch holding the Tonal arm or a doorway 45 seconds per side, child's pose 1 minute."
+  },
+  {
+   "id": "p1w4d1",
+   "week": 4,
+   "day": 1,
+   "title": "Chest + Arms",
+   "bonus": false,
+   "date": "2027-01-11",
+   "focus": "The highest-volume week. Hold your form to the last rep.",
+   "left": "1 to 2",
+   "estMin": 49,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Upper-back rotations on all fours x6 per side",
+    "Shoulder-blade push-ups x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "bb-curl",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "bench",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 4,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-floor-press",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "tri-ext",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "fly",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "kb-curl",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal standing anti-rotation press",
+     "dose": "12 per side, start at 20 lb",
+     "cue": "Side-on to the Tonal, press the handle straight out, do not let it turn you."
+    },
+    {
+     "name": "Suitcase march",
+     "dose": "40 steps per side, 60 lb kettlebell",
+     "cue": "March in place, stay perfectly upright."
+    }
+   ],
+   "cool": "Doorway chest stretch 45 seconds per side, triceps stretch 30 seconds per side."
+  },
+  {
+   "id": "p1w4d2",
+   "week": 4,
+   "day": 2,
+   "title": "Lower Body",
+   "bonus": false,
+   "date": "2027-01-12",
+   "focus": "The highest-volume week. Hold your form to the last rep.",
+   "left": "1 to 2",
+   "estMin": 48,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Deep-squat ankle rocks x8 per side",
+    "90-90 hip switches x6 per side",
+    "Bodyweight good mornings x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "rdl",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "front-squat",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 4,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "goblet-lunge",
+       "lo": 8,
+       "hi": 10
+      },
+      {
+       "id": "hip-thrust",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "box-squat",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "calf",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    },
+    {
+     "name": "Dead bug",
+     "dose": "10 per side",
+     "cue": "Low back stays pinned to the floor."
+    }
+   ],
+   "cool": "Couch stretch 45 seconds per side, seated hamstring fold 1 minute."
+  },
+  {
+   "id": "p1w4d3",
+   "week": 4,
+   "day": 3,
+   "title": "Shoulders + Back",
+   "bonus": false,
+   "date": "2027-01-14",
+   "focus": "The highest-volume week. Hold your form to the last rep.",
+   "left": "1 to 2",
+   "estMin": 51,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Child's pose to cobra x6",
+    "Wall or floor slides x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "straight-pd",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "lat-pd",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 4,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "lat-raise",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "kb-press",
+       "lo": 10,
+       "hi": 12
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "db-row",
+       "lo": 10,
+       "hi": 12
+      },
+      {
+       "id": "face-pull",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal bird dog with row",
+     "dose": "8 per side, start at 20 lb",
+     "cue": "Opposite leg long, row, hips level."
+    },
+    {
+     "name": "Side plank",
+     "dose": "30 seconds per side",
+     "cue": "Straight line from head to heels."
+    }
+   ],
+   "cool": "Lat stretch holding the Tonal arm or a doorway 45 seconds per side, child's pose 1 minute."
+  },
+  {
+   "id": "p1w4d4",
+   "week": 4,
+   "day": 4,
+   "title": "Chest + Arms B",
+   "bonus": true,
+   "date": "2027-01-15",
+   "focus": "The highest-volume week. Hold your form to the last rep.",
+   "left": "1 to 2",
+   "estMin": 48,
+   "warm": [
+    "Easy walk or jog, 2 min",
+    "Shoulder dislocates with a band or towel x10",
+    "Upper-back rotations on all fours x6 per side",
+    "Shoulder-blade push-ups x10",
+    "One light set of each block A lift x10"
+   ],
+   "blocks": [
+    {
+     "letter": "A",
+     "sets": 4,
+     "rest": 75,
+     "ex": [
+      {
+       "id": "hammer-curl",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "wide-bench",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "sets": 4,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "kb-floor-press",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "skull",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "sets": 3,
+     "rest": 60,
+     "ex": [
+      {
+       "id": "incline-press",
+       "lo": 12,
+       "hi": 15
+      },
+      {
+       "id": "rev-curl",
+       "lo": 12,
+       "hi": 15
+      }
+     ]
+    }
+   ],
+   "core": [
+    {
+     "name": "Tonal half-kneeling chop",
+     "dose": "10 per side, start at 25 lb",
+     "cue": "High to low across the body, hips still."
+    },
+    {
+     "name": "Dead bug",
+     "dose": "10 per side",
+     "cue": "Low back stays pinned to the floor."
+    }
+   ],
+   "cool": "Doorway chest stretch 45 seconds per side, triceps stretch 30 seconds per side."
+  }
+ ],
+ "ahead": [
+  "Weeks 5-6: get strong. 6-8 reps, heavier, cluster sets.",
+  "Weeks 7-10: build muscle. 6-12 reps, big lift first, drop sets.",
+  "Weeks 11-12: perform. Heavy lifts paired with explosive moves."
+ ]
+}

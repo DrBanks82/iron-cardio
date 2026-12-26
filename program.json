@@ -1,5 +1,30 @@
 {
  "id": "build-12",
+ "rope": {
+  "per": 6,
+  "levels": [
+   {
+    "rounds": 6,
+    "on": 30,
+    "off": 30
+   },
+   {
+    "rounds": 8,
+    "on": 30,
+    "off": 30
+   },
+   {
+    "rounds": 8,
+    "on": 40,
+    "off": 20
+   },
+   {
+    "rounds": 10,
+    "on": 40,
+    "off": 20
+   }
+  ]
+ },
  "title": "TWELVE WEEK BUILD",
  "phase": 1,
  "phaseName": "BUILD VOLUME",
@@ -413,7 +438,7 @@
    "left": "about 3",
    "estMin": 47,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Upper-back rotations on all fours x6 per side",
     "Shoulder-blade push-ups x10",
@@ -497,7 +522,7 @@
    "left": "about 3",
    "estMin": 46,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Deep-squat ankle rocks x8 per side",
     "90-90 hip switches x6 per side",
     "Bodyweight good mornings x10",
@@ -581,7 +606,7 @@
    "left": "about 3",
    "estMin": 49,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Child's pose to cobra x6",
     "Wall or floor slides x10",
@@ -665,7 +690,7 @@
    "left": "about 3",
    "estMin": 46,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Upper-back rotations on all fours x6 per side",
     "Shoulder-blade push-ups x10",
@@ -749,7 +774,7 @@
    "left": "about 2",
    "estMin": 46,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Deep-squat ankle rocks x8 per side",
     "90-90 hip switches x6 per side",
     "Bodyweight good mornings x10",
@@ -833,7 +858,7 @@
    "left": "about 2",
    "estMin": 49,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Child's pose to cobra x6",
     "Wall or floor slides x10",
@@ -917,7 +942,7 @@
    "left": "about 2",
    "estMin": 47,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Upper-back rotations on all fours x6 per side",
     "Shoulder-blade push-ups x10",
@@ -1001,7 +1026,7 @@
    "left": "about 2",
    "estMin": 48,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Deep-squat ankle rocks x8 per side",
     "90-90 hip switches x6 per side",
     "Bodyweight good mornings x10",
@@ -1085,7 +1110,7 @@
    "left": "about 2",
    "estMin": 48,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Child's pose to cobra x6",
     "Wall or floor slides x10",
@@ -1169,7 +1194,7 @@
    "left": "about 2",
    "estMin": 46,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Upper-back rotations on all fours x6 per side",
     "Shoulder-blade push-ups x10",
@@ -1253,7 +1278,7 @@
    "left": "about 2",
    "estMin": 46,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Deep-squat ankle rocks x8 per side",
     "90-90 hip switches x6 per side",
     "Bodyweight good mornings x10",
@@ -1337,7 +1362,7 @@
    "left": "about 2",
    "estMin": 46,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Child's pose to cobra x6",
     "Wall or floor slides x10",
@@ -1421,7 +1446,7 @@
    "left": "1 to 2",
    "estMin": 49,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Upper-back rotations on all fours x6 per side",
     "Shoulder-blade push-ups x10",
@@ -1505,7 +1530,7 @@
    "left": "1 to 2",
    "estMin": 48,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Deep-squat ankle rocks x8 per side",
     "90-90 hip switches x6 per side",
     "Bodyweight good mornings x10",
@@ -1589,7 +1614,7 @@
    "left": "1 to 2",
    "estMin": 51,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Child's pose to cobra x6",
     "Wall or floor slides x10",
@@ -1673,7 +1698,7 @@
    "left": "1 to 2",
    "estMin": 48,
    "warm": [
-    "Easy walk or jog, 2 min",
+    "Daily rope, if you have not done it yet today",
     "Shoulder dislocates with a band or towel x10",
     "Upper-back rotations on all fours x6 per side",
     "Shoulder-blade push-ups x10",

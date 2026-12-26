@@ -64,7 +64,9 @@ textarea{width:100%;height:150px;background:var(--well);color:var(--text);border
 var KEY='ic12-v1', PKEY='ic12-plan', E=window.IronEngine, app=document.getElementById('app');
 var P=null, view={tab:'today',id:null}, memOnly=false;
 var db={w:{},rest:null};
+var ropeKey='';
 try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);if(o&&o.w)db=o}}catch(e){}
+if(!db.rope)db.rope={log:{},run:null};
 function save(){try{localStorage.setItem(KEY,JSON.stringify(db));memOnly=false}catch(e){memOnly=true}}
 function esc(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function day(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
@@ -111,15 +113,46 @@ function banner(w){
   if(w.date<t)return 'Planned for '+nice(w.date)+'. Pick up right here; nothing gets skipped.';
   return '';
 }
+// ---- daily rope: one entry per date; the level rises with finished sessions, not the calendar
+function ropeLv(d){var n=Object.keys(db.rope.log).filter(function(k){return k<d}).length;return Math.min(P.rope.levels.length-1,Math.floor(n/P.rope.per))}
+function ropeTxt(l){return l.rounds+' rounds: '+l.on+' seconds on, '+l.off+' seconds off'}
+function ropeSecs(l){return l.rounds*(l.on+l.off)-l.off}
+function ropeHTML(){
+  if(!P.rope)return '';
+  var t=day(),e=db.rope.log[t],i=e?e.level:ropeLv(t),l=P.rope.levels[i],h='<section class="card" id="rope"><div class="row"><h3>Daily rope</h3><span class="mute">Level '+(i+1)+' of '+P.rope.levels.length+'</span></div><p class="target">'+ropeTxt(l)+'</p>';
+  if(e){
+    var past=Object.keys(db.rope.log).filter(function(k){return k<t&&db.rope.log[k].jumps}).sort(),p=past.length?db.rope.log[past[past.length-1]]:null;
+    h+='<p class="soft">Done today.'+(p?' Last time: '+esc(p.jumps)+' jumps.':'')+'</p><div class="row" style="margin-top:10px;align-items:flex-end"><label class="f">Total jumps<input inputmode="numeric" data-rope="1" placeholder="from the rope" value="'+esc(e.jumps)+'"></label><button data-a="ropeundo" style="min-height:48px">Undo</button></div>';
+  }else if(db.rope.run)h+='<p class="soft" style="margin-top:6px">Running. Follow the timer at the bottom.</p>';
+  else h+='<p class="soft" style="margin-top:6px">Reset the counter on your rope, then start. Low, quick jumps; turn from the wrists. Trip? Keep going, the clock does not stop.</p><div class="row" style="margin-top:12px"><button class="primary" data-a="ropego">Start '+Math.ceil(ropeSecs(l)/60)+' minutes</button><button data-a="ropedone" style="min-height:52px;white-space:nowrap">Mark done</button></div>';
+  return h+'</section>';
+}
+function drawRope(){var x=document.getElementById('rope');if(x)x.outerHTML=ropeHTML()}
+function ropeDone(d,lv){db.rope.log[d]={level:lv,jumps:''};db.rope.run=null;ropeKey='';save();drawRope()}
+function ropeLines(all){var c=new Date();c.setDate(c.getDate()-7);var from=day(c);
+  return Object.keys(db.rope.log).sort().filter(function(k){return all||k>=from}).map(function(k){var e=db.rope.log[k],l=P.rope&&P.rope.levels[e.level];return 'rope '+k+': level '+(e.level+1)+(l?', '+l.rounds+' x '+l.on+'/'+l.off:'')+(e.jumps?', '+e.jumps+' jumps':'')})}
+function ropeTick(b){
+  var r=db.rope.run,l=P.rope.levels[r.level],e=(Date.now()-r.start)/1000-10,per=l.on+l.off,tot=ropeSecs(l),k,s,txt;
+  if(e>=tot){var late=e>tot+600;if(!late)beep();
+    if(late){db.rope.run=null;ropeKey='';save();drawRope()}else ropeDone(r.day,r.level);
+    b.hidden=true;return}
+  var i=Math.floor(e/per),p=e-i*per;
+  if(e<0){k='ready';s=-e;txt='Get ready'}
+  else if(p<l.on){k='on'+i;s=l.on-p;txt='Jump. Round '+(i+1)+' of '+l.rounds}
+  else{k='off'+i;s=per-p;txt='Rest. Round '+(i+2)+' is next'}
+  if(k!==ropeKey){if(ropeKey)beep();ropeKey=k}
+  b.hidden=false;s=Math.ceil(s);document.getElementById('clock').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');document.getElementById('restTxt').textContent=txt;
+}
 function workoutHTML(w){
   var r=peek(w.id),bn=banner(w),h='';
-  h+='<header><div><p class="when">Week '+w.week+' of '+P.totalWeeks+', day '+w.day+' · about '+(w.estMin+5)+' min</p><h1>'+esc(w.title)+'</h1></div><button data-a="plan">Plan</button></header>';
+  h+='<header><div><p class="when">Week '+w.week+' of '+P.totalWeeks+', day '+w.day+' · about '+(w.estMin+5+(P.rope?Math.ceil(ropeSecs(P.rope.levels[ropeLv(day())])/60)-2:0))+' min</p><h1>'+esc(w.title)+'</h1></div><button data-a="plan">Plan</button></header>';
   if(memOnly)h+='<p class="card" style="border-color:var(--warn)">This phone is not saving your numbers. Copy them before you close the app.</p>';
   if(bn)h+='<p class="card soft">'+bn+'</p>';
+  h+=ropeHTML();
   if(r.at&&view.edit!==w.id)return h+doneHTML(w,r);
   h+='<p class="soft">'+esc(w.focus)+'</p>';
   h+='<div class="card row"><p><b>Rough day?</b><br><span class="mute">Bad sleep or sore: one fewer set each.</span></p><button data-a="rough" aria-pressed="'+!!r.rough+'" class="'+(r.rough?'on':'')+'">'+(r.rough?'On':'Off')+'</button></div>';
-  h+='<div class="block"><div class="row"><h2>Warm-up</h2><span class="mute">7 min</span></div><ul class="card" style="padding-left:32px">'+w.warm.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
+  h+='<div class="block"><div class="row"><h2>Warm-up</h2><span class="mute">rope, then 5 min</span></div><ul class="card" style="padding-left:32px">'+w.warm.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
   w.blocks.forEach(function(b){
     h+='<div class="block"><div class="row"><h2>Block '+b.letter+'</h2><span class="mute">'+nSets(b,r)+' rounds</span></div><p class="soft">Do one set of '+b.letter+'1, go straight to '+b.letter+'2, then rest '+b.rest+' seconds.</p>'
      +b.ex.map(function(e,i){return exHTML(w,r,b,e,i)}).join('')+'</div>'});
@@ -147,12 +180,12 @@ function planHTML(){
   h+='<h2 style="margin-top:28px">After this</h2><ul class="card" style="padding-left:32px">'+P.ahead.map(function(a){return '<li>'+esc(a)+'</li>'}).join('')+'</ul>';
   return h+'<button data-a="copyall" style="width:100%">Copy every workout so far</button><p class="mute" style="margin-top:8px">Your numbers live on this phone only. Copy them out as a backup.</p><div id="out"></div>';
 }
-function report(w){var r=peek(w.id);if(!r.at)return '';
+function report(w,all){var r=peek(w.id);if(!r.at)return '';
   var L=['IC12 '+w.id+' | '+r.day+' | '+w.title+(r.rough?' | rough day':'')];
   w.blocks.forEach(function(b){b.ex.forEach(function(e){var d=r.ex[e.id];if(d&&setsOf(d))L.push(e.id+': '+setsOf(d)+(d.feel?' ('+d.feel+')':''))})});
   L.push('core: '+w.core.filter(function(c,i){return r.core[i]}).length+'/'+w.core.length);
   [['bw','body weight'],['waist','waist'],['run','run'],['notes','notes']].forEach(function(m){if(r[m[0]])L.push(m[1]+': '+r[m[0]])});
-  return L.join('\n')}
+  return L.concat(all?[]:ropeLines()).join('\n')}
 function shown(){return view.id?W(view.id):current()}
 function draw(top){if(!P)return;app.innerHTML=view.tab==='plan'?planHTML():workoutHTML(shown());if(top)scrollTo(0,0)}
 function copy(txt,btn){
@@ -165,7 +198,7 @@ var ac=null,lock=null;
 function audio(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume()}catch(e){}}
 function beep(){try{[0,.28,.56].forEach(function(o){var s=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime+o;s.frequency.value=880;g.gain.setValueAtTime(.0001,n);g.gain.exponentialRampToValueAtTime(.5,n+.02);g.gain.exponentialRampToValueAtTime(.0001,n+.22);s.connect(g);g.connect(ac.destination);s.start(n);s.stop(n+.24)})}catch(e){}if(navigator.vibrate)navigator.vibrate([250,120,250])}
 function wake(){try{if(navigator.wakeLock&&!lock)navigator.wakeLock.request('screen').then(function(l){lock=l;l.addEventListener('release',function(){lock=null})}).catch(function(){})}catch(e){}}
-function tick(){var b=document.getElementById('rest'),r=db.rest;if(!r){b.hidden=true;return}
+function tick(){var b=document.getElementById('rest'),r=db.rest,rr=P&&P.rope&&db.rope.run;b.querySelector('[data-a=add]').hidden=!!rr;b.querySelector('[data-a=skip]').textContent=rr?'Stop':'Skip';if(rr)return ropeTick(b);if(!r){b.hidden=true;return}
   var s=Math.ceil((r.end-Date.now())/1000);
   if(s<=0&&!r.rung){r.rung=1;if(s>-3)beep();save()}
   if(s<-20){db.rest=null;save();b.hidden=true;return}
@@ -174,13 +207,14 @@ function tick(){var b=document.getElementById('rest'),r=db.rest;if(!r){b.hidden=
 setInterval(tick,250);
 // phones keep the app open for days: on a new day, return to the next workout
 var opened=day();
-document.addEventListener('visibilitychange',function(){if(document.hidden)return;tick();if(db.rest)wake();if(day()!==opened){opened=day();view={tab:'today',id:null};draw(1)}});
+document.addEventListener('visibilitychange',function(){if(document.hidden)return;tick();if(db.rest||db.rope.run)wake();if(day()!==opened){opened=day();view={tab:'today',id:null};draw(1)}});
 
 function slot(id,e,s){var r=rec(id),w=W(id),d=r.ex[e];
   if(!d){var x;w.blocks.forEach(function(b){b.ex.forEach(function(q){if(q.id===e)x=q})});d=r.ex[e]={lo:x.lo,hi:x.hi,sets:[],feel:''}}
   for(var i=0;i<=s;i++)if(!d.sets[i])d.sets[i]={w:'',r:'',ok:false};return d}
 function input(e,s,f){return app.querySelector('input[data-e="'+e+'"][data-s="'+s+'"][data-f="'+f+'"]')}
 app.addEventListener('input',function(ev){var t=ev.target,w=shown();
+  if(t.dataset.rope){var re=db.rope.log[day()];if(re){re.jumps=t.value.replace(/[^0-9]/g,'');save()}return}
   if(t.dataset.m){rec(w.id)[t.dataset.m]=t.value;save();return}
   if(!t.dataset.f)return;
   var s=+t.dataset.s;slot(w.id,t.dataset.e,s).sets[s][t.dataset.f]=t.value.replace(',','.');
@@ -192,8 +226,11 @@ app.addEventListener('click',function(ev){var t=ev.target.closest('[data-a]');if
   if(a==='today'){view={tab:'today'};return draw(1)}
   if(a==='open'){view={tab:'today',id:t.dataset.id};return draw(1)}
   if(a==='copy')return copy(report(w),t);
-  if(a==='copyall')return copy(P.workouts.map(report).filter(Boolean).join('\n\n'),t);
+  if(a==='copyall')return copy(P.workouts.map(function(x){return report(x,1)}).concat(ropeLines(1).join('\n')).filter(Boolean).join('\n\n'),t);
   if(a==='edit'){view={tab:'today',id:w.id,edit:w.id};return draw(1)}
+  if(a==='ropego'){db.rest=null;db.rope.run={start:Date.now(),day:day(),level:ropeLv(day())};ropeKey='';save();wake();drawRope();return tick()}
+  if(a==='ropedone')return ropeDone(day(),ropeLv(day()));
+  if(a==='ropeundo'){delete db.rope.log[day()];save();return drawRope()}
   r=rec(w.id);
   if(a==='rough'){r.rough=!r.rough;save();return draw()}
   if(a==='core'){r.core[t.dataset.i]=!r.core[t.dataset.i];t.setAttribute('aria-pressed',r.core[t.dataset.i]);return save()}
@@ -219,7 +256,7 @@ app.addEventListener('click',function(ev){var t=ev.target.closest('[data-a]');if
     if(!r.at){r.at=Date.now();r.day=day()}
     db.rest=null;save();tick();view={tab:'today',id:w.id};draw(1)}
 });
-document.getElementById('rest').addEventListener('click',function(ev){var t=ev.target.closest('[data-a]');if(!t||!db.rest)return;audio();
+document.getElementById('rest').addEventListener('click',function(ev){var t=ev.target.closest('[data-a]');if(!t)return;audio();if(db.rope.run){db.rope.run=null;ropeKey='';save();drawRope();return tick()}if(!db.rest)return;
   if(t.dataset.a==='add'){db.rest.end=Math.max(Date.now(),db.rest.end)+15000;db.rest.rung=0}else db.rest=null;save();tick()});
 
 try{var c=localStorage.getItem(PKEY);if(c)P=JSON.parse(c)}catch(e){}

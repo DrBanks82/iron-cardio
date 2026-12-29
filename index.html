@@ -74,10 +74,11 @@ function nice(s){var a=s.split('-');return new Date(+a[0],a[1]-1,+a[2]).toLocale
 function W(id){return P.workouts.filter(function(x){return x.id===id})[0]}
 function rec(id){return db.w[id]||(db.w[id]={ex:{},core:{},rough:false,bw:'',waist:'',run:'',notes:''})}
 function peek(id){return db.w[id]||{ex:{},core:{}}}
+function startIx(){return Math.max(0,P.workouts.map(function(x){return x.id}).indexOf(P.startAt))}
 function current(){
-  var t=day(),done=P.workouts.filter(function(x){return peek(x.id).day===t});
+  var t=day(),list=P.workouts.slice(startIx()),done=list.filter(function(x){return peek(x.id).day===t});
   if(done.length)return done[done.length-1];
-  return P.workouts.filter(function(x){return !peek(x.id).at})[0]||P.workouts[P.workouts.length-1];
+  return list.filter(function(x){return !peek(x.id).at})[0]||list[list.length-1];
 }
 function nSets(b,r){return b.sets-(r.rough?1:0)}
 // newest finished session containing this lift, before the one on screen
@@ -174,9 +175,9 @@ function doneHTML(w,r){
 function planHTML(){
   var cur=current(),h='<header><div><p class="when">Phase '+P.phase+': weeks 1 to 4</p><h1>Your plan</h1></div><button data-a="today">Back</button></header>',wk=0,n=P.workouts.filter(function(x){return peek(x.id).at}).length;
   h+='<p class="soft">'+n+' of '+P.workouts.length+' workouts done.</p>';
-  P.workouts.forEach(function(w){var r=peek(w.id);
+  P.workouts.forEach(function(w,ix){var r=peek(w.id);
     if(w.week!==wk){wk=w.week;h+='<h2 style="margin-top:22px">Week '+wk+'</h2>'}
-    h+='<button class="wk '+(w.id===cur.id?'on':'')+'" data-a="open" data-id="'+w.id+'"><span>'+esc(w.title)+'<br><span class="mute">'+nice(r.day||w.date)+'</span></span><span class="mute">'+(r.at?'Done':w.id===cur.id?'Up next':'')+'</span></button>'});
+    h+='<button class="wk '+(w.id===cur.id?'on':'')+'" data-a="open" data-id="'+w.id+'"><span>'+esc(w.title)+'<br><span class="mute">'+nice(r.day||w.date)+'</span></span><span class="mute">'+(r.at?'Done':w.id===cur.id?'Up next':ix<startIx()?'Not logged':'')+'</span></button>'});
   h+='<h2 style="margin-top:28px">After this</h2><ul class="card" style="padding-left:32px">'+P.ahead.map(function(a){return '<li>'+esc(a)+'</li>'}).join('')+'</ul>';
   return h+'<button data-a="copyall" style="width:100%">Copy every workout so far</button><p class="mute" style="margin-top:8px">Your numbers live on this phone only. Copy them out as a backup.</p><div id="out"></div>';
 }

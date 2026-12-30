@@ -66,6 +66,7 @@ var P=null, view={tab:'today',id:null}, memOnly=false;
 var db={w:{},rest:null};
 var ropeKey='';
 try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);if(o&&o.w)db=o}}catch(e){}
+if(!db.x)db.x={};
 if(!db.rope)db.rope={log:{},run:null};
 function save(){try{localStorage.setItem(KEY,JSON.stringify(db));memOnly=false}catch(e){memOnly=true}}
 function esc(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
@@ -172,12 +173,33 @@ function doneHTML(w,r){
   h+='<div style="margin-top:10px">'+ups.join('')+'</div></div><button class="primary" data-a="copy">Copy my numbers</button><p class="mute" style="margin:8px 0 14px">Paste them to Claude so your training log stays current.</p><div id="out"></div><button data-a="edit" style="width:100%">Edit this workout</button>';
   return h;
 }
+// ---- extra days (core, mobility): shown on their date, checked off by round, separate from the lifting order
+function extra(){var l=P.extras||[],id=view.x;return l.filter(function(x){return id?x.id===id:!view.id&&x.date===day()})[0]}
+function xpeek(id){return db.x[id]||{ck:{}}}
+function extraHTML(x){
+  var r=xpeek(x.id),h='<header><div><p class="when">'+nice(x.date)+' · about '+x.estMin+' min with the rope</p><h1>'+esc(x.title)+'</h1></div><button data-a="plan">Plan</button></header>';
+  if(memOnly)h+='<p class="card" style="border-color:var(--warn)">This phone is not saving your numbers. Copy them before you close the app.</p>';
+  h+=ropeHTML();
+  if(r.at)return h+'<div class="card"><h2 style="color:var(--go)">Workout done</h2><p class="soft">Finished '+nice(r.day)+'. '+xDone(x,r)+' rounds checked off.</p></div><button class="primary" data-a="xcopy">Copy my numbers</button><div id="out"></div><button data-a="xedit" style="width:100%;margin-top:14px">Edit this workout</button>';
+  h+='<p class="soft">'+esc(x.focus)+' Your next lifting workout is waiting under Plan.</p>';
+  x.blocks.forEach(function(b,i){
+    h+='<div class="block"><div class="row"><h2>'+esc(b.title)+'</h2><span class="mute">'+b.min+' min</span></div><p class="soft">'+(b.rounds>1?b.rounds+' rounds, one move after the other.':'Once through.')+(b.rest?' Rest '+b.rest+' seconds after each round.':'')+'</p><section class="card">'
+     +b.items.map(function(m,j){return '<div style="padding:10px 0;'+(j?'border-top:1px solid var(--line)':'padding-top:0')+'"><h3>'+esc(m.name)+'</h3><p class="target">'+esc(m.dose)+'</p><p class="soft">'+esc(m.cue)+'</p></div>'}).join('')
+     +'<div class="feel" style="grid-template-columns:repeat('+b.rounds+',1fr)">';
+    for(var n=0;n<b.rounds;n++){var on=!!r.ck[i+'-'+n];h+='<button data-a="xr" data-b="'+i+'" data-n="'+n+'" aria-pressed="'+on+'" class="'+(on?'on':'')+'">'+(b.rounds>1?'Round '+(n+1):'Done')+(on?' ✓':'')+'</button>'}
+    h+='</div></section></div>'});
+  return h+'<div class="block"><h2>Finish</h2><div class="card"><label class="f">Notes<input data-xn="1" placeholder="Weights you changed, what felt tight" value="'+esc(r.notes)+'"></label><p id="msg" role="status" style="color:var(--warn);margin:10px 0"></p><button class="primary" data-a="xfin">Finish workout</button></div></div>';
+}
+function xDone(x,r){return x.blocks.reduce(function(s,b,i){for(var n=0;n<b.rounds;n++)if(r.ck[i+'-'+n])s++;return s},0)+' of '+x.blocks.reduce(function(s,b){return s+b.rounds},0)}
+function xLines(all){var c=new Date();c.setDate(c.getDate()-7);var from=day(c);
+  return (P.extras||[]).filter(function(x){var r=db.x[x.id];return r&&r.at&&(all||r.day>=from)}).map(function(x){var r=db.x[x.id];return 'extra '+r.day+': '+x.title+', '+x.blocks.map(function(b,i){var k=0;for(var n=0;n<b.rounds;n++)if(r.ck[i+'-'+n])k++;return b.title+' '+k+'/'+b.rounds}).join(', ')+(r.notes?', notes: '+r.notes:'')})}
 function planHTML(){
   var cur=current(),h='<header><div><p class="when">Phase '+P.phase+': weeks 1 to 4</p><h1>Your plan</h1></div><button data-a="today">Back</button></header>',wk=0,n=P.workouts.filter(function(x){return peek(x.id).at}).length;
   h+='<p class="soft">'+n+' of '+P.workouts.length+' workouts done.</p>';
   P.workouts.forEach(function(w,ix){var r=peek(w.id);
     if(w.week!==wk){wk=w.week;h+='<h2 style="margin-top:22px">Week '+wk+'</h2>'}
     h+='<button class="wk '+(w.id===cur.id?'on':'')+'" data-a="open" data-id="'+w.id+'"><span>'+esc(w.title)+'<br><span class="mute">'+nice(r.day||w.date)+'</span></span><span class="mute">'+(r.at?'Done':w.id===cur.id?'Up next':ix<startIx()?'Not logged':'')+'</span></button>'});
+  if((P.extras||[]).length)h+='<h2 style="margin-top:28px">Extra days</h2>'+P.extras.map(function(x){return '<button class="wk" data-a="openx" data-id="'+x.id+'"><span>'+esc(x.title)+'<br><span class="mute">'+nice(x.date)+'</span></span><span class="mute">'+(xpeek(x.id).at?'Done':'')+'</span></button>'}).join('');
   h+='<h2 style="margin-top:28px">After this</h2><ul class="card" style="padding-left:32px">'+P.ahead.map(function(a){return '<li>'+esc(a)+'</li>'}).join('')+'</ul>';
   return h+'<button data-a="copyall" style="width:100%">Copy every workout so far</button><p class="mute" style="margin-top:8px">Your numbers live on this phone only. Copy them out as a backup.</p><div id="out"></div>';
 }
@@ -186,9 +208,9 @@ function report(w,all){var r=peek(w.id);if(!r.at)return '';
   w.blocks.forEach(function(b){b.ex.forEach(function(e){var d=r.ex[e.id];if(d&&setsOf(d))L.push(e.id+': '+setsOf(d)+(d.feel?' ('+d.feel+')':''))})});
   L.push('core: '+w.core.filter(function(c,i){return r.core[i]}).length+'/'+w.core.length);
   [['bw','body weight'],['waist','waist'],['run','run'],['notes','notes']].forEach(function(m){if(r[m[0]])L.push(m[1]+': '+r[m[0]])});
-  return L.concat(all?[]:ropeLines()).join('\n')}
+  return L.concat(all?[]:ropeLines().concat(xLines())).join('\n')}
 function shown(){return view.id?W(view.id):current()}
-function draw(top){if(!P)return;app.innerHTML=view.tab==='plan'?planHTML():workoutHTML(shown());if(top)scrollTo(0,0)}
+function draw(top){if(!P)return;var x=extra();app.innerHTML=view.tab==='plan'?planHTML():x?extraHTML(x):workoutHTML(shown());if(top)scrollTo(0,0)}
 function copy(txt,btn){
   function box(){document.getElementById('out').innerHTML='<p class="soft">Copy did not work here. Press and hold to select this:</p><textarea readonly>'+esc(txt)+'</textarea>'}
   if(!txt){btn.textContent='Nothing finished yet';return}
@@ -216,6 +238,7 @@ function slot(id,e,s){var r=rec(id),w=W(id),d=r.ex[e];
 function input(e,s,f){return app.querySelector('input[data-e="'+e+'"][data-s="'+s+'"][data-f="'+f+'"]')}
 app.addEventListener('input',function(ev){var t=ev.target,w=shown();
   if(t.dataset.rope){var re=db.rope.log[day()];if(re){re.jumps=t.value.replace(/[^0-9]/g,'');save()}return}
+  if(t.dataset.xn){var xi=extra().id;(db.x[xi]=db.x[xi]||{ck:{}}).notes=t.value;save();return}
   if(t.dataset.m){rec(w.id)[t.dataset.m]=t.value;save();return}
   if(!t.dataset.f)return;
   var s=+t.dataset.s;slot(w.id,t.dataset.e,s).sets[s][t.dataset.f]=t.value.replace(',','.');
@@ -226,8 +249,20 @@ app.addEventListener('click',function(ev){var t=ev.target.closest('[data-a]');if
   if(a==='plan'){view={tab:'plan'};return draw(1)}
   if(a==='today'){view={tab:'today'};return draw(1)}
   if(a==='open'){view={tab:'today',id:t.dataset.id};return draw(1)}
+  if(a==='openx'){view={tab:'today',x:t.dataset.id};return draw(1)}
+  if(a[0]==='x'){
+    var x=extra();r=db.x[x.id]=db.x[x.id]||{ck:{}};
+    if(a==='xcopy')return copy(xLines(1).filter(function(l){return l.indexOf('extra '+r.day+':')===0}).concat(ropeLines()).join('\n'),t);
+    if(a==='xedit'){r.at=0;save();return draw(1)}
+    if(a==='xfin'){
+      if(xDone(x,r)[0]==='0'){document.getElementById('msg').textContent='Check off at least one round first.';return}
+      r.at=Date.now();r.day=r.day||day();db.rest=null;save();tick();return draw(1)}
+    var k=t.dataset.b+'-'+t.dataset.n,b=x.blocks[+t.dataset.b],n=+t.dataset.n,on=r.ck[k]=!r.ck[k];
+    t.setAttribute('aria-pressed',on);t.className=on?'on':'';t.textContent=(b.rounds>1?'Round '+(n+1):'Done')+(on?' ✓':'');
+    if(on&&b.rest){var nb=x.blocks[+t.dataset.b+1];db.rest={end:Date.now()+b.rest*1000,next:n+1<b.rounds?b.items[0].name+', round '+(n+2):nb?nb.title:'finish'};wake()}
+    save();return tick()}
   if(a==='copy')return copy(report(w),t);
-  if(a==='copyall')return copy(P.workouts.map(function(x){return report(x,1)}).concat(ropeLines(1).join('\n')).filter(Boolean).join('\n\n'),t);
+  if(a==='copyall')return copy(P.workouts.map(function(x){return report(x,1)}).concat(ropeLines(1).concat(xLines(1)).join('\n')).filter(Boolean).join('\n\n'),t);
   if(a==='edit'){view={tab:'today',id:w.id,edit:w.id};return draw(1)}
   if(a==='ropego'){db.rest=null;db.rope.run={start:Date.now(),day:day(),level:ropeLv(day())};ropeKey='';save();wake();drawRope();return tick()}
   if(a==='ropedone')return ropeDone(day(),ropeLv(day()));

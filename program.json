@@ -1,5 +1,126 @@
 {
  "id": "build-12",
+ "extras": [
+  {
+   "id": "x20261230",
+   "date": "2026-12-30",
+   "title": "Core + Mobility",
+   "estMin": 47,
+   "focus": "Move well, brace hard, carry heavy. Nothing here goes to failure.",
+   "blocks": [
+    {
+     "title": "Mobility flow",
+     "min": 8,
+     "rounds": 2,
+     "rest": 0,
+     "items": [
+      {
+       "name": "World's greatest stretch",
+       "dose": "4 per side",
+       "cue": "Long lunge, elbow to the instep, then reach to the ceiling."
+      },
+      {
+       "name": "Open book",
+       "dose": "6 per side",
+       "cue": "On your side, knees stacked, turn the top arm and chest open."
+      },
+      {
+       "name": "90-90 hip switches",
+       "dose": "6 per side",
+       "cue": "Sit tall, both knees move together."
+      },
+      {
+       "name": "Down dog to cobra",
+       "dose": "6 slow reps",
+       "cue": "Heels down, then hips low and chest through."
+      }
+     ]
+    },
+    {
+     "title": "Get up and carry",
+     "min": 12,
+     "rounds": 3,
+     "rest": 60,
+     "items": [
+      {
+       "name": "Turkish get-up, 35 lb",
+       "dose": "2 per side",
+       "cue": "Eyes on the bell, arm locked, own every position."
+      },
+      {
+       "name": "Suitcase carry, 60 lb",
+       "dose": "40 steps per side",
+       "cue": "Stand tall. Do not let the bell pull you over."
+      }
+     ]
+    },
+    {
+     "title": "Swing and crawl",
+     "min": 7,
+     "rounds": 3,
+     "rest": 45,
+     "items": [
+      {
+       "name": "Kettlebell swing, 45 lb",
+       "dose": "15 reps",
+       "cue": "Snap the hips, brace hard at the top."
+      },
+      {
+       "name": "Bear crawl",
+       "dose": "30 steps",
+       "cue": "Knees an inch off the floor, hips level. Go forward, then back."
+      }
+     ]
+    },
+    {
+     "title": "Core",
+     "min": 9,
+     "rounds": 3,
+     "rest": 45,
+     "items": [
+      {
+       "name": "Tonal half-kneeling lift, 20 lb",
+       "dose": "10 per side",
+       "cue": "Low to high across the body, hips still."
+      },
+      {
+       "name": "Plank pull-through, 35 lb",
+       "dose": "8 per side",
+       "cue": "Drag the bell under you without twisting."
+      },
+      {
+       "name": "Hollow hold",
+       "dose": "30 seconds",
+       "cue": "Low back pinned to the floor."
+      }
+     ]
+    },
+    {
+     "title": "Stretch",
+     "min": 5,
+     "rounds": 1,
+     "rest": 0,
+     "items": [
+      {
+       "name": "Couch stretch",
+       "dose": "1 minute per side",
+       "cue": "Squeeze the glute, ribs down."
+      },
+      {
+       "name": "Bench lat stretch",
+       "dose": "1 minute",
+       "cue": "Elbows on the bench, sink the chest."
+      },
+      {
+       "name": "Seated hamstring fold",
+       "dose": "1 minute",
+       "cue": "Long spine, breathe out slowly."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "startAt": "p1w2d1",
  "rope": {
   "per": 6,
